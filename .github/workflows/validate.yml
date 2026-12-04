@@ -1,0 +1,21 @@
+name: Offline asset acquisition validation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/acquire.py'
+      - 'tools/test_acquire.py'
+      - '.github/workflows/validate.yml'
+permissions:
+  contents: read
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile and run local fixtures (no provider requests)
+        run: |
+          python3 -m py_compile tools/acquire.py tools/test_acquire.py
+          python3 tools/test_acquire.py -v
+          python3 tools/acquire.py --plan
