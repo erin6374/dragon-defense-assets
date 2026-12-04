@@ -1,19 +1,42 @@
 """Bounded CC0 asset intake; Python standard library only."""
 import argparse, csv, hashlib, html, io, json, re, time, urllib.parse as u, urllib.request as r, zipfile
 from pathlib import Path
+from html.parser import HTMLParser
 from datetime import datetime, timezone
 PACKS=['car-kit','city-kit-commercial','city-kit-industrial','city-kit-roads','city-kit-suburban','furniture-kit','particle-pack','smoke-particles','light-masks','impact-sounds','interface-sounds','foley-sounds','ui-pack','skyboxes']
 QUERIES=['brick','asphalt','concrete','paving','roof','metal','wood','gravel','rubble','stone','plaster','tiles']
+KENNEY_PINNED={'car-kit':'https://kenney.nl/media/pages/assets/car-kit/1a312ec241-1775131960/kenney_car-kit.zip'}
 MAX_FILE=100*1024**2
 MAX_TOTAL=350*1024**2
 def request(url):
     time.sleep(1)
-    return r.urlopen(r.Request(url,headers={'User-Agent':'DragonDefenseAssetIntake/0.4'}),timeout=30)
+    return r.urlopen(r.Request(url,headers={'User-Agent':'DragonDefenseAssetIntake/0.5'}),timeout=30)
 def read(url):
     with request(url) as f: return f.read(8*1024**2).decode('utf-8-sig')
+class DownloadLinks(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.values=[]
+    def handle_starttag(self,tag,attrs):
+        for key,value in attrs:
+            if key in ('href','data-url','data-download') and value:
+                self.values.append(value)
 def kenney_links(page,body):
-    matches=re.findall(r'''(?:href|data-url|data-download)\s*=\s*["']([^"']+\.zip(?:\?[^"']*)?)["']''',body,re.I)
-    return list(dict.fromkeys(x for raw in matches if (x:=u.urljoin(page,html.unescape(raw))) and u.urlparse(x).scheme=='https' and u.urlparse(x).hostname in ('kenney.nl','www.kenney.nl') and '/media/' in u.urlparse(x).path))
+    parser=DownloadLinks()
+    parser.feed(body)
+    slug=u.urlparse(page).path.rstrip('/').rsplit('/',1)[-1]
+    prefix='/media/pages/assets/'+slug+'/'
+    links=[]
+    for raw in parser.values:
+        url=u.urljoin(page,html.unescape(raw))
+        p=u.urlparse(url)
+        if (p.scheme=='https' and p.netloc in ('kenney.nl','www.kenney.nl')
+                and p.path.startswith(prefix) and p.path.lower().endswith('.zip')):
+            links.append(url)
+    return list(dict.fromkeys(links))
+def kenney_candidates(page,body):
+    slug=u.urlparse(page).path.rstrip('/').rsplit('/',1)[-1]
+    return list(dict.fromkeys(kenney_links(page,body)+([KENNEY_PINNED[slug]] if slug in KENNEY_PINNED else [])))
 def ambient_links(body):
     out={}
     for row in csv.reader(io.StringIO(body)):
@@ -73,7 +96,13 @@ def main():
         if ('kenney',slug) in seen:continue
         page='https://kenney.nl/assets/'+slug
         try:
-            links=kenney_links(page,read(page))
+            try:
+                body=read(page)
+            except Exception as e:
+                if slug not in KENNEY_PINNED:raise
+                print('Page retrieval failed; using documented public URL:',slug,str(e),flush=True)
+                body=''
+            links=kenney_candidates(page,body)
             if not links:raise ValueError('no direct free ZIP link found; manual review')
             acquire('kenney',slug,links[0],page,'https://kenney.nl/support')
         except Exception as e:fail('kenney',slug,e)
@@ -89,7 +118,7 @@ def main():
                 if count>=args.per_material or spent>=MAX_TOTAL:break
             if not links:raise ValueError('no matching 1K JPG ZIP links found')
         except Exception as e:fail('ambientcg',term,e)
-    result={'version':'0.4','timestamp_utc':datetime.now(timezone.utc).isoformat(),'transfer_bytes':spent,'downloaded':sum(x['state']=='downloaded' for x in report),'records':report,'status':'candidate intake only; not game-ready'}
+    result={'version':'0.5','timestamp_utc':datetime.now(timezone.utc).isoformat(),'transfer_bytes':spent,'downloaded':sum(x['state']=='downloaded' for x in report),'records':report,'status':'candidate intake only; not game-ready'}
     (root/'inventory.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     print('Inventory:',root/'inventory.json',flush=True)
     return 0 if result['downloaded'] else 1
