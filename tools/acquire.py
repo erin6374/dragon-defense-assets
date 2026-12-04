@@ -3,14 +3,48 @@ import argparse, csv, hashlib, html, io, json, re, time, urllib.parse as u, urll
 from pathlib import Path
 from html.parser import HTMLParser
 from datetime import datetime, timezone
-PACKS=['car-kit','city-kit-commercial','city-kit-industrial','city-kit-roads','city-kit-suburban','furniture-kit','particle-pack','smoke-particles','light-masks','impact-sounds','interface-sounds','foley-sounds','ui-pack','skyboxes']
+PACKS=['car-kit','city-kit-roads','city-kit-commercial','city-kit-industrial','furniture-kit','prototype-kit','building-kit','factory-kit','modular-buildings','city-kit-suburban','particle-pack','smoke-particles','light-masks','impact-sounds','interface-sounds','foley-sounds','ui-pack','skyboxes']
 QUERIES=['brick','asphalt','concrete','paving','roof','metal','wood','gravel','rubble','stone','plaster','tiles']
 KENNEY_PINNED={'car-kit':'https://kenney.nl/media/pages/assets/car-kit/1a312ec241-1775131960/kenney_car-kit.zip'}
 MAX_FILE=100*1024**2
 MAX_TOTAL=350*1024**2
+MAX_UNPACKED=1024**3
+MAX_ENTRIES=20000
+
+class TransferBudget:
+    def __init__(self, max_file=MAX_FILE, max_total=MAX_TOTAL):
+        self.max_file=max_file
+        self.max_total=max_total
+        self.spent=0
+    def copy(self, src, dst):
+        declared=src.headers.get('Content-Length')
+        declared=int(declared) if declared is not None else None
+        if declared is not None and (declared<0 or declared>min(self.max_file,self.max_total-self.spent)):
+            raise ValueError('declared download exceeds remaining budget')
+        n=0
+        while True:
+            if declared is not None and n==declared: break
+            remaining=min(self.max_file-n,self.max_total-self.spent)
+            if declared is not None:remaining=min(remaining,declared-n)
+            if remaining<=0:raise ValueError('download budget exhausted before confirmed EOF')
+            chunk=src.read(min(1024*1024,remaining))
+            if not chunk:break
+            n+=len(chunk); self.spent+=len(chunk)
+            dst.write(chunk)
+        if declared is not None and n!=declared:raise ValueError('incomplete download')
+        return n
+
+def inspect_zip(path):
+    with zipfile.ZipFile(path) as z:
+        entries=z.infolist()
+        if len(entries)>MAX_ENTRIES or sum(i.file_size for i in entries)>MAX_UNPACKED:
+            raise ValueError('ZIP expansion limit exceeded')
+        bad=z.testzip()
+        if bad is not None:raise ValueError('ZIP CRC failure: '+bad)
+        return {'archive_entries':len(entries),'asset_file_entries':sum(Path(i.filename).suffix.lower() in {'.glb','.gltf','.fbx','.obj','.blend','.png','.jpg','.jpeg','.wav','.ogg','.mp3','.hdr','.exr'} for i in entries),'license_entries':[i.filename for i in entries if 'license' in i.filename.lower()][:20],'zip_crc':'passed','uncompressed_bytes':sum(i.file_size for i in entries)}
 def request(url):
     time.sleep(1)
-    return r.urlopen(r.Request(url,headers={'User-Agent':'DragonDefenseAssetIntake/0.5'}),timeout=30)
+    return r.urlopen(r.Request(url,headers={'User-Agent':'DragonDefenseAssetIntake/0.6'}),timeout=30)
 def read(url):
     with request(url) as f: return f.read(8*1024**2).decode('utf-8-sig')
 class DownloadLinks(HTMLParser):
@@ -47,10 +81,10 @@ def ambient_links(body):
             if re.fullmatch(r'[A-Za-z0-9]+_1K-JPG\.zip',name): out.setdefault(name,s)
     return out
 def main():
-    a=argparse.ArgumentParser(); a.add_argument('--output',default='asset-cache'); a.add_argument('--per-material',type=int,default=3,choices=range(1,6)); a.add_argument('--plan',action='store_true'); args=a.parse_args()
+    a=argparse.ArgumentParser(); a.add_argument('--output',default='asset-cache'); a.add_argument('--per-material',type=int,default=3,choices=range(1,6)); a.add_argument('--scope',choices=('packs','materials','all'),default='packs'); a.add_argument('--plan',action='store_true'); args=a.parse_args()
     if args.plan:
-        print(json.dumps({'kenney_packs':PACKS,'ambientcg_queries':QUERIES,'max_materials':len(QUERIES)*args.per_material,'max_total_MiB':350},indent=2)); return 0
-    root=Path(args.output); root.mkdir(parents=True,exist_ok=True); report=[]; spent=0
+        print(json.dumps({'scope':args.scope,'kenney_packs':PACKS if args.scope!='materials' else [],'ambientcg_queries':QUERIES if args.scope!='packs' else [],'max_materials':0 if args.scope=='packs' else len(QUERIES)*args.per_material,'max_total_MiB':350},indent=2)); return 0
+    root=Path(args.output); root.mkdir(parents=True,exist_ok=True); report=[]; budget=TransferBudget()
     catalog_dir=Path(__file__).resolve().parents[1]/'catalog'
     seen=set()
     for catalog in sorted(catalog_dir.glob('*-identities.json')):
@@ -59,40 +93,27 @@ def main():
                 seen.add((record['provider'],record['id']))
     print('Previously acquired identities excluded:',len(seen),flush=True)
     def acquire(provider,key,url,source,license_url):
-        nonlocal spent
-        if (provider,key) in seen:return
-        seen.add((provider,key)); dest=root/provider/(key+'.zip'); dest.parent.mkdir(exist_ok=True); tmp=dest.with_suffix('.part'); record={'provider':provider,'id':key,'source':source,'download':url,'claimed_license':'CC0-1.0','license_url':license_url,'file':str(dest.relative_to(root)),'state':'error','review':'pending'}
+        if (provider,key) in seen:return True
+        dest=root/provider/(key+'.zip'); dest.parent.mkdir(exist_ok=True); tmp=dest.with_suffix('.part'); record={'provider':provider,'id':key,'source':source,'download':url,'claimed_license':'CC0-1.0','license_url':license_url,'file':str(dest.relative_to(root)),'state':'error','review':'pending'}
         try:
             if not dest.exists():
-                n=0
                 with request(url) as f, tmp.open('wb') as o:
-                    declared=f.headers.get('Content-Length')
-                    if declared is not None and int(declared)>min(MAX_FILE,MAX_TOTAL-spent):
-                        raise ValueError('declared download exceeds remaining budget')
-                    while True:
-                        remaining=min(MAX_FILE-n,MAX_TOTAL-spent)
-                        if remaining<=0:
-                            if declared is not None and n==int(declared): break
-                            raise ValueError('download budget exhausted before confirmed EOF')
-                        chunk=f.read(min(1024*1024,remaining))
-                        if not chunk: break
-                        n+=len(chunk); spent+=len(chunk)
-                        o.write(chunk)
-                    if declared is not None and n!=int(declared):
-                        raise ValueError('incomplete download')
-                if not zipfile.is_zipfile(tmp):raise ValueError('not a ZIP archive')
+                    budget.copy(f,o)
+                record.update(inspect_zip(tmp))
                 tmp.replace(dest)
-            with zipfile.ZipFile(dest) as z:
-                record['archive_entries']=len(z.infolist()); record['asset_file_entries']=sum(Path(i.filename).suffix.lower() in {'.glb','.gltf','.fbx','.obj','.blend','.png','.jpg','.jpeg','.wav','.ogg','.mp3','.hdr','.exr'} for i in z.infolist()); record['license_entries']=[i.filename for i in z.infolist() if 'license' in i.filename.lower()][:20]
+            else:
+                record.update(inspect_zip(dest))
             h=hashlib.sha256()
             with dest.open('rb') as f:
                 for b in iter(lambda:f.read(1024*1024),b''):h.update(b)
             record.update(state='downloaded',sha256=h.hexdigest(),bytes=dest.stat().st_size)
+            seen.add((provider,key))
         except Exception as e: record['error']=str(e); tmp.unlink(missing_ok=True)
         report.append(record); print(provider,key,record['state'],flush=True)
+        return record['state']=='downloaded'
     def fail(provider,key,exc):report.append({'provider':provider,'id':key,'state':'discovery_error','error':str(exc)})
-    for slug in PACKS:
-        if spent>=MAX_TOTAL:break
+    for slug in (PACKS if args.scope!='materials' else []):
+        if budget.spent>=MAX_TOTAL:break
         if ('kenney',slug) in seen:continue
         page='https://kenney.nl/assets/'+slug
         try:
@@ -104,10 +125,12 @@ def main():
                 body=''
             links=kenney_candidates(page,body)
             if not links:raise ValueError('no direct free ZIP link found; manual review')
-            acquire('kenney',slug,links[0],page,'https://kenney.nl/support')
+            for url in links[:2]:
+                if budget.spent>=MAX_TOTAL:break
+                if acquire('kenney',slug,url,page,'https://kenney.nl/support'):break
         except Exception as e:fail('kenney',slug,e)
-    for term in QUERIES:
-        if spent>=MAX_TOTAL:break
+    for term in (QUERIES if args.scope!='packs' else []):
+        if budget.spent>=MAX_TOTAL:break
         try:
             api='https://ambientcg.com/api/v2/downloads_csv?'+u.urlencode({'q':term,'type':'Material','sort':'Popular'})
             links=ambient_links(read(api)); count=0
@@ -115,10 +138,10 @@ def main():
                 key=name.removesuffix('.zip')
                 if ('ambientcg',key) in seen:continue
                 acquire('ambientcg',key,url,'https://ambientcg.com/a/'+name.split('_')[0],'https://docs.ambientcg.com/license/'); count+=1
-                if count>=args.per_material or spent>=MAX_TOTAL:break
+                if count>=args.per_material or budget.spent>=MAX_TOTAL:break
             if not links:raise ValueError('no matching 1K JPG ZIP links found')
         except Exception as e:fail('ambientcg',term,e)
-    result={'version':'0.5','timestamp_utc':datetime.now(timezone.utc).isoformat(),'transfer_bytes':spent,'downloaded':sum(x['state']=='downloaded' for x in report),'records':report,'status':'candidate intake only; not game-ready'}
+    result={'version':'0.6','timestamp_utc':datetime.now(timezone.utc).isoformat(),'scope':args.scope,'transfer_bytes':budget.spent,'downloaded':sum(x['state']=='downloaded' for x in report),'records':report,'status':'candidate intake only; not game-ready'}
     (root/'inventory.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     print('Inventory:',root/'inventory.json',flush=True)
     return 0 if result['downloaded'] else 1
