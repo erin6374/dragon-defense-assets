@@ -36,10 +36,20 @@ def main():
             if not dest.exists():
                 n=0
                 with request(url) as f, tmp.open('wb') as o:
-                    while chunk:=f.read(1024*1024):
+                    declared=f.headers.get('Content-Length')
+                    if declared is not None and int(declared)>min(MAX_FILE,MAX_TOTAL-spent):
+                        raise ValueError('declared download exceeds remaining budget')
+                    while True:
+                        remaining=min(MAX_FILE-n,MAX_TOTAL-spent)
+                        if remaining<=0:
+                            if declared is not None and n==int(declared): break
+                            raise ValueError('download budget exhausted before confirmed EOF')
+                        chunk=f.read(min(1024*1024,remaining))
+                        if not chunk: break
                         n+=len(chunk); spent+=len(chunk)
-                        if n>MAX_FILE or spent>MAX_TOTAL: raise ValueError('download budget exceeded')
                         o.write(chunk)
+                    if declared is not None and n!=int(declared):
+                        raise ValueError('incomplete download')
                 if not zipfile.is_zipfile(tmp):raise ValueError('not a ZIP archive')
                 tmp.replace(dest)
             with zipfile.ZipFile(dest) as z:
@@ -71,7 +81,7 @@ def main():
                 if count>=args.per_material or spent>=MAX_TOTAL:break
             if not links:raise ValueError('no matching 1K JPG ZIP links found')
         except Exception as e:fail('ambientcg',term,e)
-    result={'version':'0.2','timestamp_utc':datetime.now(timezone.utc).isoformat(),'transfer_bytes':spent,'downloaded':sum(x['state']=='downloaded' for x in report),'records':report,'status':'candidate intake only; not game-ready'}
+    result={'version':'0.3','timestamp_utc':datetime.now(timezone.utc).isoformat(),'transfer_bytes':spent,'downloaded':sum(x['state']=='downloaded' for x in report),'records':report,'status':'candidate intake only; not game-ready'}
     (root/'inventory.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     print('Inventory:',root/'inventory.json',flush=True)
     return 0 if result['downloaded'] else 1
