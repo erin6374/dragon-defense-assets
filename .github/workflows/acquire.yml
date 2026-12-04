@@ -1,0 +1,31 @@
+name: Asset acquisition pilot
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/acquire.yml'
+permissions:
+  contents: read
+concurrency:
+  group: asset-intake
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and display plan
+        run: |
+          python3 -m py_compile tools/acquire.py
+          python3 tools/acquire.py --plan
+      - name: Acquire candidates
+        run: python3 tools/acquire.py --output asset-cache
+      - name: Preserve candidate archives and inventory
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: asset-intake-${{ github.run_id }}
+          path: asset-cache/
+          if-no-files-found: warn
+          retention-days: 14
