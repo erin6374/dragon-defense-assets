@@ -1,0 +1,274 @@
+{
+  "schema": 1,
+  "source_run": 47374656800,
+  "source_commit": "f02802402dac55cc11dbda0b9376089a62ca0975",
+  "artifact_id": 15860367891,
+  "expires_at": "2026-12-18T16:21:31Z",
+  "status": "temporary retention; review pending",
+  "records": [
+    {
+      "provider": "ambientcg",
+      "id": "Ground111_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Ground111",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Ground107_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Ground107",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Bricks097_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Bricks097",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Concrete049_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Concrete049",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Asphalt033_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Asphalt033",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Road012A_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Road012A",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Concrete048_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Concrete048",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Concrete034_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Concrete034",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Concrete047A_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Concrete047A",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "PavingStones153_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/PavingStones153",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "PavingStones152_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/PavingStones152",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "PavingStones151_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/PavingStones151",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "RoofingTiles013A_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/RoofingTiles013A",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "RoofingTiles014A_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/RoofingTiles014A",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "RoofingTiles012A_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/RoofingTiles012A",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Metal064_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Metal064",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Metal063_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Metal063",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "CorrugatedSteel009_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/CorrugatedSteel009",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Wood099_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Wood099",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Wood098_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Wood098",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Wood097_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Wood097",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Ground110_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Ground110",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Ground108_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Ground108",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Gravel043_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Gravel043",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Bricks113A_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Bricks113A",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Bricks108A_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Bricks108A",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Bricks106A_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Bricks106A",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Plaster001_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Plaster001",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "PaintedPlaster017_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/PaintedPlaster017",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Plaster007_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Plaster007",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Tiles141_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Tiles141",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Tiles143_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Tiles143",
+      "license_url": "https://docs.ambientcg.com/license/"
+    },
+    {
+      "provider": "ambientcg",
+      "id": "Tiles139_1K-JPG",
+      "state": "downloaded",
+      "review": "pending",
+      "source": "https://ambientcg.com/a/Tiles139",
+      "license_url": "https://docs.ambientcg.com/license/"
+    }
+  ]
+}
