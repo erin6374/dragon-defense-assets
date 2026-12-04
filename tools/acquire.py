@@ -8,7 +8,7 @@ MAX_FILE=100*1024**2
 MAX_TOTAL=350*1024**2
 def request(url):
     time.sleep(1)
-    return r.urlopen(r.Request(url,headers={'User-Agent':'DragonDefenseAssetIntake/0.2'}),timeout=30)
+    return r.urlopen(r.Request(url,headers={'User-Agent':'DragonDefenseAssetIntake/0.4'}),timeout=30)
 def read(url):
     with request(url) as f: return f.read(8*1024**2).decode('utf-8-sig')
 def kenney_links(page,body):
@@ -27,7 +27,14 @@ def main():
     a=argparse.ArgumentParser(); a.add_argument('--output',default='asset-cache'); a.add_argument('--per-material',type=int,default=3,choices=range(1,6)); a.add_argument('--plan',action='store_true'); args=a.parse_args()
     if args.plan:
         print(json.dumps({'kenney_packs':PACKS,'ambientcg_queries':QUERIES,'max_materials':len(QUERIES)*args.per_material,'max_total_MiB':350},indent=2)); return 0
-    root=Path(args.output); root.mkdir(parents=True,exist_ok=True); report=[]; seen=set(); spent=0
+    root=Path(args.output); root.mkdir(parents=True,exist_ok=True); report=[]; spent=0
+    catalog_dir=Path(__file__).resolve().parents[1]/'catalog'
+    seen=set()
+    for catalog in sorted(catalog_dir.glob('*-identities.json')):
+        for record in json.loads(catalog.read_text(encoding='utf-8'))['records']:
+            if record['state']=='downloaded':
+                seen.add((record['provider'],record['id']))
+    print('Previously acquired identities excluded:',len(seen),flush=True)
     def acquire(provider,key,url,source,license_url):
         nonlocal spent
         if (provider,key) in seen:return
@@ -63,6 +70,7 @@ def main():
     def fail(provider,key,exc):report.append({'provider':provider,'id':key,'state':'discovery_error','error':str(exc)})
     for slug in PACKS:
         if spent>=MAX_TOTAL:break
+        if ('kenney',slug) in seen:continue
         page='https://kenney.nl/assets/'+slug
         try:
             links=kenney_links(page,read(page))
@@ -81,7 +89,7 @@ def main():
                 if count>=args.per_material or spent>=MAX_TOTAL:break
             if not links:raise ValueError('no matching 1K JPG ZIP links found')
         except Exception as e:fail('ambientcg',term,e)
-    result={'version':'0.3','timestamp_utc':datetime.now(timezone.utc).isoformat(),'transfer_bytes':spent,'downloaded':sum(x['state']=='downloaded' for x in report),'records':report,'status':'candidate intake only; not game-ready'}
+    result={'version':'0.4','timestamp_utc':datetime.now(timezone.utc).isoformat(),'transfer_bytes':spent,'downloaded':sum(x['state']=='downloaded' for x in report),'records':report,'status':'candidate intake only; not game-ready'}
     (root/'inventory.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     print('Inventory:',root/'inventory.json',flush=True)
     return 0 if result['downloaded'] else 1
