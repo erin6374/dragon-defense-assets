@@ -1,31 +1,46 @@
 name: Asset acquisition pilot
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/acquire.yml'
+  schedule:
+    - cron: '37 8 5 12 *'
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: asset-intake
   cancel-in-progress: false
 jobs:
   acquire:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - name: Validate and display plan
+      - name: Validate offline
         run: |
-          python3 -m py_compile tools/acquire.py
-          python3 tools/acquire.py --plan
-      - name: Acquire candidates
-        run: python3 tools/acquire.py --output asset-cache
+          python3 -m py_compile tools/acquire.py tools/batch_guard.py
+          python3 tools/test_acquire.py -v
+          python3 tools/test_batch_guard.py -v
+      - name: Authorize planned Batch 002 only
+        id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/batch_guard.py
+      - name: Acquire model packs
+        if: steps.guard.outputs.allowed == 'true'
+        run: |
+          python3 tools/acquire.py --scope packs --max-total-mib 250 --plan
+          python3 tools/acquire.py --scope packs --max-total-mib 250 --output asset-cache
+      - name: Print inventory for independent review
+        if: always() && steps.guard.outputs.allowed == 'true'
+        run: |
+          if [ -f asset-cache/inventory.json ]; then cat asset-cache/inventory.json; fi
       - name: Preserve candidate archives and inventory
-        if: always()
+        if: always() && steps.guard.outputs.allowed == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: asset-intake-${{ github.run_id }}
           path: asset-cache/
           if-no-files-found: warn
           retention-days: 14
+          compression-level: 0

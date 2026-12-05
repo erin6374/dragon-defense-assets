@@ -44,7 +44,7 @@ def inspect_zip(path):
         return {'archive_entries':len(entries),'asset_file_entries':sum(Path(i.filename).suffix.lower() in {'.glb','.gltf','.fbx','.obj','.blend','.png','.jpg','.jpeg','.wav','.ogg','.mp3','.hdr','.exr'} for i in entries),'license_entries':[i.filename for i in entries if 'license' in i.filename.lower()][:20],'zip_crc':'passed','uncompressed_bytes':sum(i.file_size for i in entries)}
 def request(url):
     time.sleep(1)
-    return r.urlopen(r.Request(url,headers={'User-Agent':'DragonDefenseAssetIntake/0.6'}),timeout=30)
+    return r.urlopen(r.Request(url,headers={'User-Agent':'DragonDefenseAssetIntake/0.7'}),timeout=30)
 def read(url):
     with request(url) as f: return f.read(8*1024**2).decode('utf-8-sig')
 class DownloadLinks(HTMLParser):
@@ -81,10 +81,11 @@ def ambient_links(body):
             if re.fullmatch(r'[A-Za-z0-9]+_1K-JPG\.zip',name): out.setdefault(name,s)
     return out
 def main():
-    a=argparse.ArgumentParser(); a.add_argument('--output',default='asset-cache'); a.add_argument('--per-material',type=int,default=3,choices=range(1,6)); a.add_argument('--scope',choices=('packs','materials','all'),default='packs'); a.add_argument('--plan',action='store_true'); args=a.parse_args()
+    a=argparse.ArgumentParser(); a.add_argument('--output',default='asset-cache'); a.add_argument('--per-material',type=int,default=3,choices=range(1,6)); a.add_argument('--scope',choices=('packs','materials','all'),default='packs'); a.add_argument('--max-total-mib',type=int,default=350); a.add_argument('--plan',action='store_true'); args=a.parse_args()
+    if not 1<=args.max_total_mib<=350:a.error('--max-total-mib must be 1 through 350')
     if args.plan:
-        print(json.dumps({'scope':args.scope,'kenney_packs':PACKS if args.scope!='materials' else [],'ambientcg_queries':QUERIES if args.scope!='packs' else [],'max_materials':0 if args.scope=='packs' else len(QUERIES)*args.per_material,'max_total_MiB':350},indent=2)); return 0
-    root=Path(args.output); root.mkdir(parents=True,exist_ok=True); report=[]; budget=TransferBudget()
+        print(json.dumps({'scope':args.scope,'kenney_packs':PACKS if args.scope!='materials' else [],'ambientcg_queries':QUERIES if args.scope!='packs' else [],'max_materials':0 if args.scope=='packs' else len(QUERIES)*args.per_material,'max_total_MiB':args.max_total_mib},indent=2)); return 0
+    root=Path(args.output); root.mkdir(parents=True,exist_ok=True); report=[]; budget=TransferBudget(max_total=args.max_total_mib*1024**2)
     catalog_dir=Path(__file__).resolve().parents[1]/'catalog'
     seen=set()
     for catalog in sorted(catalog_dir.glob('*-identities.json')):
@@ -113,7 +114,7 @@ def main():
         return record['state']=='downloaded'
     def fail(provider,key,exc):report.append({'provider':provider,'id':key,'state':'discovery_error','error':str(exc)})
     for slug in (PACKS if args.scope!='materials' else []):
-        if budget.spent>=MAX_TOTAL:break
+        if budget.spent>=budget.max_total:break
         if ('kenney',slug) in seen:continue
         page='https://kenney.nl/assets/'+slug
         try:
@@ -126,11 +127,11 @@ def main():
             links=kenney_candidates(page,body)
             if not links:raise ValueError('no direct free ZIP link found; manual review')
             for url in links[:2]:
-                if budget.spent>=MAX_TOTAL:break
+                if budget.spent>=budget.max_total:break
                 if acquire('kenney',slug,url,page,'https://kenney.nl/support'):break
         except Exception as e:fail('kenney',slug,e)
     for term in (QUERIES if args.scope!='packs' else []):
-        if budget.spent>=MAX_TOTAL:break
+        if budget.spent>=budget.max_total:break
         try:
             api='https://ambientcg.com/api/v2/downloads_csv?'+u.urlencode({'q':term,'type':'Material','sort':'Popular'})
             links=ambient_links(read(api)); count=0
@@ -138,10 +139,10 @@ def main():
                 key=name.removesuffix('.zip')
                 if ('ambientcg',key) in seen:continue
                 acquire('ambientcg',key,url,'https://ambientcg.com/a/'+name.split('_')[0],'https://docs.ambientcg.com/license/'); count+=1
-                if count>=args.per_material or budget.spent>=MAX_TOTAL:break
+                if count>=args.per_material or budget.spent>=budget.max_total:break
             if not links:raise ValueError('no matching 1K JPG ZIP links found')
         except Exception as e:fail('ambientcg',term,e)
-    result={'version':'0.6','timestamp_utc':datetime.now(timezone.utc).isoformat(),'scope':args.scope,'transfer_bytes':budget.spent,'downloaded':sum(x['state']=='downloaded' for x in report),'records':report,'status':'candidate intake only; not game-ready'}
+    result={'version':'0.7','timestamp_utc':datetime.now(timezone.utc).isoformat(),'scope':args.scope,'transfer_bytes':budget.spent,'downloaded':sum(x['state']=='downloaded' for x in report),'records':report,'status':'candidate intake only; not game-ready'}
     (root/'inventory.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     print('Inventory:',root/'inventory.json',flush=True)
     return 0 if result['downloaded'] else 1
