@@ -1,0 +1,22 @@
+name: Poly Haven public metadata probe
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/polyhaven-probe.yml'
+permissions:
+  contents: read
+concurrency:
+  group: polyhaven-metadata-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate adapter offline
+        run: python3 tools/test_polyhaven.py -v
+      - name: Inspect five released model metadata records only
+        run: python3 tools/probe_polyhaven.py

@@ -1,0 +1,132 @@
+{
+  "version": "0.7",
+  "timestamp_utc": "2026-12-05T05:14:26.159993+00:00",
+  "scope": "packs",
+  "transfer_bytes": 15266,
+  "downloaded": 0,
+  "records": [
+    {
+      "provider": "kenney",
+      "id": "car-kit",
+      "source": "https://kenney.nl/assets/car-kit",
+      "download": "https://kenney.nl/media/pages/assets/car-kit/1a312ec241-1775131960/kenney_car-kit.zip",
+      "claimed_license": "CC0-1.0",
+      "license_url": "https://kenney.nl/support",
+      "file": "kenney/car-kit.zip",
+      "state": "error",
+      "review": "pending",
+      "error": "File is not a zip file"
+    },
+    {
+      "provider": "kenney",
+      "id": "city-kit-roads",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "city-kit-commercial",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "city-kit-industrial",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "furniture-kit",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "prototype-kit",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "building-kit",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "factory-kit",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "modular-buildings",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "city-kit-suburban",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "particle-pack",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "smoke-particles",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "light-masks",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "impact-sounds",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "interface-sounds",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "foley-sounds",
+      "state": "discovery_error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "provider": "kenney",
+      "id": "ui-pack",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    },
+    {
+      "provider": "kenney",
+      "id": "skyboxes",
+      "state": "discovery_error",
+      "error": "no direct free ZIP link found; manual review"
+    }
+  ],
+  "status": "candidate intake only; not game-ready",
+  "workflow_run": 47482740965,
+  "source_commit": "1d3cee2af9d2cc8175f667fb9315c2837edd2a4b",
+  "artifact": {
+    "id": 15916229995,
+    "bytes": 3605,
+    "expires_at": "2026-12-19T05:14:26Z"
+  },
+  "evidence": "Inventory printed in completed workflow job 145557247667; no archive bytes acquired."
+}
