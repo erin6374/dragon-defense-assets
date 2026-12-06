@@ -1,0 +1,75 @@
+name: Preserve verified ambientCG pilot
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/preserve-ambientcg-pilot.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: preserve-ambientcg-pilot-15860367891
+  cancel-in-progress: false
+jobs:
+  preserve:
+    if: github.repository == 'erin6374/dragon-defense-assets'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ambientcg-pilot-20261204
+      ARCHIVE: ambientcg-pilot-15860367891.zip
+      EXPECTED_SHA256: d450a75b7d263d20035b1a532eac5fe977c851e3e38bd5dc2dd8e70db6a984b4
+    steps:
+      - name: Recover, verify and retain original artifact
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release already exists; verify its retained archive without overwriting."
+            gh release download "$TAG" --pattern "$ARCHIVE" --dir .
+            echo "$EXPECTED_SHA256  $ARCHIVE" | sha256sum -c -
+            exit 0
+          fi
+          gh api "/repos/$GH_REPO/actions/artifacts/15860367891" > artifact-metadata.json
+          jq -e '.expired == false and .size_in_bytes == 191588621 and .workflow_run.id == 47374656800 and .workflow_run.head_sha == "f02802402dac55cc11dbda0b9376089a62ca0975"' artifact-metadata.json
+          gh api "/repos/$GH_REPO/actions/artifacts/15860367891/zip" > "$ARCHIVE"
+          test "$(stat -c%s "$ARCHIVE")" = 191588621
+          echo "$EXPECTED_SHA256  $ARCHIVE" | sha256sum -c -
+          python - "$ARCHIVE" <<'PY'
+          import hashlib, io, json, sys, zipfile
+          with zipfile.ZipFile(sys.argv[1]) as z:
+              if z.testzip() is not None:
+                  raise ValueError("Invalid outer archive")
+              inv = json.loads(z.read("inventory.json"))
+              expected = {r["id"]: r for r in inv["records"] if r.get("state") == "downloaded" and r.get("provider") == "ambientcg"}
+              members = [n for n in z.namelist() if n.endswith(".zip")]
+              if len(members) != 33 or len(expected) != 33:
+                  raise ValueError("Unexpected candidate count")
+              hashes = set()
+              for n in members:
+                  b = z.read(n)
+                  ident = n.rsplit("/", 1)[-1].removesuffix(".zip")
+                  rec = expected[ident]
+                  digest = hashlib.sha256(b).hexdigest()
+                  if len(b) > 100*1024**2 or rec.get("sha256") != digest or digest in hashes:
+                      raise ValueError("Archive validation failed: " + n)
+                  hashes.add(digest)
+                  with zipfile.ZipFile(io.BytesIO(b)) as nested:
+                      if nested.testzip() is not None:
+                          raise ValueError("Nested CRC failure: " + n)
+              print("33 distinct archives verified against original inventory")
+          PY
+          printf '%s  %s\n' "$EXPECTED_SHA256" "$ARCHIVE" > SHA256SUMS.txt
+          cat > release-notes.md <<'EOF'
+          Preservation of the bounded ambientCG material intake from GitHub Actions run 47374656800, commit f02802402dac55cc11dbda0b9376089a62ca0975.
+          Original artifact 15860367891; 33 material archives; CC0-1.0 (https://docs.ambientcg.com/license/).
+          This is a source preservation release, not a game-ready pack. No new provider downloads.
+          The original inventory is inside the ZIP. Outer SHA-256, nested CRC and inventory hashes are checked before publication.
+          EOF
+          gh release create "$TAG" "$ARCHIVE" SHA256SUMS.txt artifact-metadata.json --target "$GITHUB_SHA" --title "ambientCG pilot — preserved source archive" --notes-file release-notes.md --draft
+          gh release edit "$TAG" --draft=false
+          gh release view "$TAG" --json url,assets
+          echo "Retention release: https://github.com/$GH_REPO/releases/tag/$TAG" >> "$GITHUB_STEP_SUMMARY"
