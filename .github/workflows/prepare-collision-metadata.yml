@@ -1,0 +1,47 @@
+name: Prepare urban model scale and collision metadata
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/prepare-collision-metadata.yml']
+permissions:
+  contents: write
+concurrency:
+  group: urban-model-proxies-v1
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.repository == 'erin6374/dragon-defense-assets' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: urban-model-proxies-v1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recover and audit published derivative geometry
+        run: |
+          set -euo pipefail
+          mkdir source
+          gh release download urban-models-prepared-v1 --pattern 'urban-models-*-v1.zip' --dir source
+          python3 scripts/prepare_collision_metadata.py source prepared
+      - name: Publish candidate proxy and scale metadata
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then echo 'Release exists; refusing overwrite'; exit 1; fi
+          cd prepared
+          sha256sum *.zip *.json ATTRIBUTION.txt > SHA256SUMS.txt
+          gh release create "$TAG" *.zip *.json ATTRIBUTION.txt SHA256SUMS.txt --draft --target "$GITHUB_SHA" --title 'Urban model bounds and proxy candidates v1' --notes 'Actual decoded vertex positions transformed into asset scene coordinates across all 15 GLBs. Five conservative disabled-by-default box proxy candidates. Facade box broadphase/debug only. No physics integration, world placement, route clearance or runtime approval. Powered by Poly Haven.'
+          gh release view "$TAG" --json assets > /tmp/assets.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          assets={a['name']:a for a in json.loads(Path('/tmp/assets.json').read_text())['assets']}
+          for line in Path('SHA256SUMS.txt').read_text().splitlines():
+              digest,name=line.split(maxsplit=1)
+              assert assets[name]['digest']=='sha256:'+digest and assets[name]['size']==Path(name).stat().st_size
+          assert len(assets)==4
+          PY
+          gh release edit "$TAG" --draft=false
+          gh release view "$TAG" --json url,assets
