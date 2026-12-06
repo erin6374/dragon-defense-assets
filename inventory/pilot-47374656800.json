@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "project": "Dragon Defense shared asset library",
+  "record_date": "2026-12-06",
+  "source_run": {
+    "id": 47374656800,
+    "job_id": 145186451290,
+    "commit": "f02802402dac55cc11dbda0b9376089a62ca0975",
+    "artifact_id": 15860367891,
+    "artifact_url": "https://github.com/erin6374/dragon-defense-assets/actions/runs/47374656800/artifacts/15860367891",
+    "artifact_bytes": 191588621,
+    "artifact_sha256": "d450a75b7d263d20035b1a532eac5fe977c851e3e38bd5dc2dd8e70db6a984b4",
+    "expires_at": "2026-12-18T16:21:31Z",
+    "evidence": "GitHub job log and artifact metadata agree; artifact bytes not re-read for this record."
+  },
+  "provider": {
+    "name": "ambientCG",
+    "license": "CC0-1.0",
+    "license_evidence": "https://docs.ambientcg.com/license/",
+    "api_docs": "https://docs.ambientcg.com/api/",
+    "license_checked": "2026-12-06"
+  },
+  "counts": {
+    "download_logged": 33,
+    "game_ready": 0
+  },
+  "candidates": [
+    {
+      "id": "Ground111",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Ground111",
+      "archive_name": "Ground111_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Ground107",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Ground107",
+      "archive_name": "Ground107_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Bricks097",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Bricks097",
+      "archive_name": "Bricks097_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Concrete049",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Concrete049",
+      "archive_name": "Concrete049_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Asphalt033",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Asphalt033",
+      "archive_name": "Asphalt033_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Road012A",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Road012A",
+      "archive_name": "Road012A_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Concrete048",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Concrete048",
+      "archive_name": "Concrete048_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Concrete034",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Concrete034",
+      "archive_name": "Concrete034_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Concrete047A",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Concrete047A",
+      "archive_name": "Concrete047A_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "PavingStones153",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=PavingStones153",
+      "archive_name": "PavingStones153_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "PavingStones152",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=PavingStones152",
+      "archive_name": "PavingStones152_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "PavingStones151",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=PavingStones151",
+      "archive_name": "PavingStones151_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "RoofingTiles013A",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=RoofingTiles013A",
+      "archive_name": "RoofingTiles013A_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "RoofingTiles014A",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=RoofingTiles014A",
+      "archive_name": "RoofingTiles014A_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "RoofingTiles012A",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=RoofingTiles012A",
+      "archive_name": "RoofingTiles012A_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Metal064",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Metal064",
+      "archive_name": "Metal064_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Metal063",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Metal063",
+      "archive_name": "Metal063_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "CorrugatedSteel009",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=CorrugatedSteel009",
+      "archive_name": "CorrugatedSteel009_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Wood099",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Wood099",
+      "archive_name": "Wood099_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Wood098",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Wood098",
+      "archive_name": "Wood098_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Wood097",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Wood097",
+      "archive_name": "Wood097_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Ground110",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Ground110",
+      "archive_name": "Ground110_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Ground108",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Ground108",
+      "archive_name": "Ground108_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Gravel043",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Gravel043",
+      "archive_name": "Gravel043_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Bricks113A",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Bricks113A",
+      "archive_name": "Bricks113A_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Bricks108A",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Bricks108A",
+      "archive_name": "Bricks108A_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Bricks106A",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Bricks106A",
+      "archive_name": "Bricks106A_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Plaster001",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Plaster001",
+      "archive_name": "Plaster001_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "PaintedPlaster017",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=PaintedPlaster017",
+      "archive_name": "PaintedPlaster017_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Plaster007",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Plaster007",
+      "archive_name": "Plaster007_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Tiles141",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Tiles141",
+      "archive_name": "Tiles141_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Tiles143",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Tiles143",
+      "archive_name": "Tiles143_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    },
+    {
+      "id": "Tiles139",
+      "variant": "1K-JPG",
+      "asset_page": "https://ambientcg.com/view?id=Tiles139",
+      "archive_name": "Tiles139_1K-JPG.zip",
+      "state": "download_logged",
+      "sha256": null,
+      "bytes": null,
+      "archive_entries": null,
+      "game_ready": false
+    }
+  ],
+  "retention": {
+    "state": "temporary_artifact_only",
+    "next_steps": [
+      "Download existing artifact before expiry; verify outer SHA-256 against recorded digest.",
+      "Extract inventory.json and reconcile all 33 archives; record actual per-archive bytes, SHA-256 and safe ZIP entries; detect duplicates.",
+      "Retain selected verified redistribution-compatible textures with provenance, avoiding indiscriminate raw archive commits.",
+      "Validate normal-map convention, color space, tiling, texture budget and target renderer appearance before game-ready designation."
+    ],
+    "notes": "Per-archive evidence intentionally null until byte-level inventory is recovered; source pages constructed from logged provider IDs, not individually revalidated."
+  }
+}
