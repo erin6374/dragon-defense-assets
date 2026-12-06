@@ -1,0 +1,52 @@
+name: Audit and preserve Poly Haven urban model batch
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/preserve-urban-batch-003.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: preserve-urban-batch-003
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.repository == 'erin6374/dragon-defense-assets'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: urban-models-source-v1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify existing artifact only
+        run: |
+          set -euo pipefail
+          gh api "/repos/$GH_REPO/actions/artifacts/15977844513" > artifact-metadata.json
+          jq -e '.expired == false and .size_in_bytes == 24116146 and .workflow_run.id == 47627539838 and .workflow_run.head_sha == "a303f5a5d8409332afdd0dabe8671171af6660bf"' artifact-metadata.json
+          gh api "/repos/$GH_REPO/actions/artifacts/15977844513/zip" > source.zip
+          test "$(stat -c%s source.zip)" = 24116146
+          echo '577bbea476e9c85504de6655c28f756c093b7b9511d9bb28851d93e258896c69  source.zip' | sha256sum -c -
+      - name: Audit source packages and geometry
+        run: python3 scripts/audit_urban_models.py source.zip published
+      - name: Publish verified source model candidates
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then echo 'Release exists; refusing overwrite'; exit 1; fi
+          cp artifact-metadata.json published/
+          cd published
+          sha256sum *.zip *.json ATTRIBUTION.txt > SHA256SUMS.txt
+          gh release create "$TAG" *.zip *.json ATTRIBUTION.txt SHA256SUMS.txt --draft --target "$GITHUB_SHA" --title 'Urban models v1 — audited source candidates' --notes 'Five Poly Haven CC0 glTF models from Batch 003. Verified original archive and component checksums, dependency references, geometry inventory and texture dimensions. No simplification, visual validation, collision or renderer performance tests claimed. Powered by Poly Haven.'
+          gh release view "$TAG" --json assets > /tmp/assets.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          assets={a['name']:a for a in json.loads(Path('/tmp/assets.json').read_text())['assets']}
+          for line in Path('SHA256SUMS.txt').read_text().splitlines():
+              digest,name=line.split(maxsplit=1)
+              assert assets[name]['digest']=='sha256:'+digest and assets[name]['size']==Path(name).stat().st_size
+          PY
+          gh release edit "$TAG" --draft=false
+          gh release view "$TAG" --json url,assets
