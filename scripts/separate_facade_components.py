@@ -13,6 +13,23 @@ def glb(g,b):
     j=json.dumps(g,separators=(',',':')).encode();j+=b' '*((-len(j))%4)
     b+=b'\0'*((-len(b))%4)
     return struct.pack('<4sII',b'glTF',2,28+len(j)+len(b))+struct.pack('<I4s',len(j),b'JSON')+j+struct.pack('<I4s',len(b),b'BIN\0')+b
+def module_bounds(g,b):
+    # Architectural planes can have zero thickness. Never infer a solid collider.
+    lo=[math.inf]*3;hi=[-math.inf]*3;count=0
+    for p in g['meshes'][0]['primitives']:
+        a=g['accessors'][p['attributes']['POSITION']];v=g['bufferViews'][a['bufferView']]
+        require(a['componentType']==5126 and a['type']=='VEC3' and 'sparse' not in a,'unsupported position')
+        stride=v.get('byteStride',12);start=v.get('byteOffset',0)+a.get('byteOffset',0)
+        require(stride>=12 and a['count']>0 and start+(a['count']-1)*stride+12<=v.get('byteOffset',0)+v['byteLength']<=len(b),'position range')
+        for i in range(a['count']):
+            xyz=struct.unpack_from('<3f',b,start+i*stride)
+            require(all(math.isfinite(x) for x in xyz),'nonfinite coordinate')
+            for j,x in enumerate(xyz):lo[j]=min(lo[j],x);hi[j]=max(hi[j],x)
+            count+=1
+    size=[h-l for l,h in zip(lo,hi)]
+    require(count>0 and sum(x>1e-8 for x in size)>=2,'empty or line-like module')
+    return {'min':lo,'max':hi,'size':size,'center':[(l+h)/2 for l,h in zip(lo,hi)],'decoded_position_count':count,'planar':any(x<=1e-8 for x in size)}
+
 def main(src,out):
     src,out=map(Path,(src,out));out.mkdir(exist_ok=True)
     catalog=json.loads(Path('catalog/batch-003-prepared-release.json').read_text())
@@ -97,7 +114,7 @@ def main(src,out):
             for k in ('materials','textures','images','samplers'):
                 if not d[k]:del d[k]
             # Internal GLB representation for decoded local bounds; images aren't used by bounds().
-            local=copy.deepcopy(d);local['buffers'][0].pop('uri');bb=bounds(glb(local,bytes(buf)))
+            bb=module_bounds(d,bytes(buf))
             p=root/'components'/(name+'.gltf');q=p.with_suffix('.bin');write_json(p,d);q.write_bytes(buf)
             for im in d.get('images',[]):require((p.parent/im['uri']).is_file(),'missing shared texture')
             tier_rows.append({'id':name,'category':name.split('_')[0],'gltf':str(p.relative_to(out)),'gltf_sha256':sha(p.read_bytes()),'geometry':str(q.relative_to(out)),'geometry_sha256':sha(q.read_bytes()),'triangles':triangles,'primitive_count':len(mesh['primitives']),'local_bounds_m':bb,'source_display_translation_m':node.get('translation',[0,0,0]),'placement':'local origin preserved; source display translation is provenance only, do not apply to game placement','collider_enabled':False})
