@@ -425,9 +425,16 @@
     }
   ],
   "retention": {
-    "state": "recovered_to_chat_workspace_not_durable_repository_binary_storage",
-    "notes": "Original artifact and generated batch ZIPs available for user download in preparation chat; save locally or publish as release assets. Do not treat chat workspace as permanent storage.",
-    "expiry": "2026-12-18T16:21:31Z"
+    "state": "verified_published_github_release",
+    "release_url": "https://github.com/erin6374/dragon-defense-assets/releases/tag/ambientcg-pilot-20261204",
+    "archive_url": "https://github.com/erin6374/dragon-defense-assets/releases/download/ambientcg-pilot-20261204/ambientcg-pilot-15860367891.zip",
+    "release_asset_id": 840083801,
+    "bytes": 191588621,
+    "sha256": "d450a75b7d263d20035b1a532eac5fe977c851e3e38bd5dc2dd8e70db6a984b4",
+    "retention_run_id": 47627011648,
+    "retention_commit": "1a5f52144c86115bd8d057db6c81b74392600479",
+    "verified_at": "2026-12-06T08:16:41Z",
+    "evidence": "GitHub Actions success; release asset digest and byte size match original artifact; nested CRC and inventory hashes checked for 33 distinct archives."
   },
   "preparation": {
     "version": "materials-v1",
@@ -470,6 +477,14 @@
     ],
     "validation": "Each encoded WebP decoded and dimensions verified; all three ZIP CRC tests passed; renderer and GPU memory tests not run.",
     "attribution": "Materials from ambientCG.com (CC0).",
-    "full_manifest": "Included in each downloadable batch, with per-file source and derivative hashes."
+    "full_manifest": "Included in each downloadable batch, with per-file source and derivative hashes.",
+    "rebuild": {
+      "script": "scripts/prepare_materials.py",
+      "script_commit": "c4fb80bb4ef545e770cadb605561282830a9242a",
+      "workflow_commit": "368287ad6c022ae56bdf97875954d563ff98e63d",
+      "run_id": 47627184628,
+      "status": "queued_at_last_check",
+      "notes": "Rebuilt packages will have their own release checksums; existing locally prepared batch hashes remain valid only for earlier packages."
+    }
   }
 }
