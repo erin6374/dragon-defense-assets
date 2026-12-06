@@ -1,0 +1,80 @@
+name: Build and retain three texture quality tiers
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-material-tiers.yml'
+permissions:
+  contents: write
+concurrency:
+  group: publish-material-tiers-v1
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.repository == 'erin6374/dragon-defense-assets'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: materials-v1-rebuild
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install fixed preparation dependencies
+        run: python -m pip install --disable-pip-version-check Pillow==12.3.0 numpy==2.3.5
+      - name: Rebuild from preserved source
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release download ambientcg-pilot-20261204 --pattern ambientcg-pilot-15860367891.zip --dir .
+          echo 'd450a75b7d263d20035b1a532eac5fe977c851e3e38bd5dc2dd8e70db6a984b4  ambientcg-pilot-15860367891.zip' | sha256sum -c -
+          python scripts/prepare_materials.py ambientcg-pilot-15860367891.zip prepared
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('prepared')
+          m=json.loads((p/'manifest.json').read_text())
+          batches=json.loads((p/'batch-verification.json').read_text())
+          assert len(m['assets'])==33 and m['verification']['archives_crc_passed']==33
+          assert len(batches)==3 and {b['tier']: b['textures'] for b in batches}=={'mobile':102,'balanced':102,'cinematic':135}
+          assert sum(b['bytes'] for b in batches)<350*1024**2
+          assert not m['duplicates']
+          print('Batch count, texture count, archive count and size gates passed')
+          PY
+      - name: Publish verified derivatives and metadata
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo 'Existing release detected. Refusing to overwrite; inspect release before retry.'
+            exit 1
+          fi
+          cd prepared
+          sha256sum dragon-defense-materials-*-v1-rebuild.zip manifest.json ATTRIBUTION.txt contact-sheet.jpg batch-verification.json > SHA256SUMS.txt
+          cat > release-notes.md <<'EOF'
+          Three independently verified material packages prepared from the permanent ambientCG pilot source release (33 CC0 materials).
+          Mobile: 256px. Balanced: 512px. Cinematic: 1024px maximum.
+          Each ZIP contains a tier-specific manifest, source and derivative checksums, attribution, and preview contact sheet. Normal convention is OpenGL +Y; ORM is AO/roughness/metalness, with non-color maps linear.
+          Rebuild from pinned Python dependencies. Release checksums supersede the earlier local batch checksums for these rebuilt packages only.
+          Offline verified; renderer appearance, GPU memory, tiling and Android performance still require approval. No game branches changed.
+          EOF
+          gh release create "$TAG" dragon-defense-materials-*-v1-rebuild.zip manifest.json ATTRIBUTION.txt contact-sheet.jpg batch-verification.json SHA256SUMS.txt --target "$GITHUB_SHA" --title 'Prepared materials v1 — Mobile, Balanced, Cinematic' --notes-file release-notes.md --draft
+          gh release view "$TAG" --json assets > uploaded-assets.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          assets={a['name']:a for a in json.loads(Path('uploaded-assets.json').read_text())['assets']}
+          for line in Path('SHA256SUMS.txt').read_text().splitlines():
+              digest,name=line.split(maxsplit=1)
+              a=assets[name]
+              assert a['digest']=='sha256:'+digest and a['size']==Path(name).stat().st_size and a['state']=='uploaded',name
+          assert len(assets)==8
+          print('Eight release assets matched local SHA-256 and byte sizes')
+          PY
+          gh release edit "$TAG" --draft=false
+          gh release view "$TAG" --json url,assets
+          echo "Material release: https://github.com/$GH_REPO/releases/tag/$TAG" >> "$GITHUB_STEP_SUMMARY"
