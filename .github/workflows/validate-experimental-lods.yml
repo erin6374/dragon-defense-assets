@@ -1,0 +1,52 @@
+name: Validate experimental LOD geometry
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/validate-experimental-lods.yml']
+permissions:
+  contents: write
+concurrency:
+  group: validate-experimental-lods-v1
+  cancel-in-progress: false
+jobs:
+  validate:
+    if: github.repository == 'erin6374/dragon-defense-assets' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: urban-lod-validation-v1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check Pillow==12.3.0 numpy==2.3.5
+      - name: Recover existing exact release assets
+        run: |
+          mkdir source experimental
+          gh release download urban-models-prepared-v1 --pattern '*.zip' --dir source
+          gh release download urban-lod-experiments-v1 --pattern '*.glb' --pattern 'manifest.json' --dir experimental
+      - name: Produce dimension and silhouette comparison evidence
+        run: python scripts/validate_experimental_lods.py source experimental validated
+      - name: Publish review evidence, including failed screenings
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then echo 'Existing release; refusing overwrite'; exit 1; fi
+          cd validated
+          sha256sum *.png *.json *.zip ATTRIBUTION.txt > SHA256SUMS.txt
+          gh release create "$TAG" *.png *.json *.zip ATTRIBUTION.txt SHA256SUMS.txt --draft --target "$GITHUB_SHA" --title 'Urban LOD v1 — dimensional and silhouette review' --notes 'Four experimental GLBs compared with prior and cinematic variants in four orthographic geometry projections. Includes provisional screening thresholds and explicit failed checks. Not textured visual validation, game-ready approval or runtime testing. Derived from Poly Haven CC0 models.'
+          gh release view "$TAG" --json assets > /tmp/assets.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          assets={a['name']:a for a in json.loads(Path('/tmp/assets.json').read_text())['assets']}
+          for line in Path('SHA256SUMS.txt').read_text().splitlines():
+              digest,name=line.split(maxsplit=1)
+              assert assets[name]['digest']=='sha256:'+digest and assets[name]['size']==Path(name).stat().st_size
+          assert len(assets)==8
+          PY
+          gh release edit "$TAG" --draft=false
+          gh release view "$TAG" --json url,assets
