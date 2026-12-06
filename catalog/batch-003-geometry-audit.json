@@ -1,0 +1,5148 @@
+{
+  "schema_version": 1,
+  "source_run": 47627539838,
+  "source_artifact": 15977844513,
+  "source_sha256": "577bbea476e9c85504de6655c28f756c093b7b9511d9bb28851d93e258896c69",
+  "license_url": "https://polyhaven.com/license",
+  "api_terms": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+  "models": [
+    {
+      "id": "concrete_road_barrier_02-1k-gltf",
+      "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+      "license": "CC0-1.0",
+      "archive": "concrete_road_barrier_02-1k-gltf.zip",
+      "archive_bytes": 2844359,
+      "archive_sha256": "6c843fe2e8fe5a53e6ab5a234e4f2f5267f1fa6fe7afd9abc4471d3ac1b3174e",
+      "mesh_count": 1,
+      "node_count": 1,
+      "primitive_count": 1,
+      "mesh_definition_vertices": 12499,
+      "mesh_definition_triangles": 23822,
+      "materials": 1,
+      "images": [
+        {
+          "uri": "textures/concrete_road_barrier_02_nor_gl_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 923479,
+          "sha256": "42ec702843df209f0aef1d247c76dfb91385f0bf3b226b752d22a4c0e3780a31"
+        },
+        {
+          "uri": "textures/concrete_road_barrier_02_diff_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 741673,
+          "sha256": "9329260ebfc8632a5d47d9b344ab6f916e26604e73ebd2c495fee544df4bdefa"
+        },
+        {
+          "uri": "textures/concrete_road_barrier_02_arm_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 717138,
+          "sha256": "6fb282f242ce86a3e44663678c2e0366c37de8244b08acc003d99771cb780e53"
+        }
+      ],
+      "primitives": [
+        {
+          "vertices": 12499,
+          "triangles": 23822,
+          "mode": 4,
+          "local_position_min": [
+            -0.7761769890785217,
+            -0.0027944163884967566,
+            -0.2540489733219147
+          ],
+          "local_position_max": [
+            0.7892323732376099,
+            1.1091585159301758,
+            0.18809300661087036
+          ],
+          "material": 0
+        }
+      ],
+      "nodes": [
+        {
+          "mesh": 0,
+          "name": "concrete_road_barrier_02"
+        }
+      ],
+      "extensions_required": [],
+      "state": "source_audited_pending_visual_and_runtime_QA"
+    },
+    {
+      "id": "concrete_road_barrier-1k-gltf",
+      "source": "https://polyhaven.com/a/concrete_road_barrier",
+      "license": "CC0-1.0",
+      "archive": "concrete_road_barrier-1k-gltf.zip",
+      "archive_bytes": 3558125,
+      "archive_sha256": "62925ca04d2d49d672c60616627e6a747bfb3bfd065795d0a28fefcaa6def9b1",
+      "mesh_count": 1,
+      "node_count": 1,
+      "primitive_count": 1,
+      "mesh_definition_vertices": 31514,
+      "mesh_definition_triangles": 60928,
+      "materials": 1,
+      "images": [
+        {
+          "uri": "textures/concrete_road_barrier_nor_gl_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 961760,
+          "sha256": "c1072f51ff5c3d7158f0fbb0aa26e82b816b745b9f03639c4816832af2b37c52"
+        },
+        {
+          "uri": "textures/concrete_road_barrier_diff_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 792641,
+          "sha256": "88b2d79829ffec7b11ac4d9c8554328f30b665d2c17f634197fde4f1ca8696fe"
+        },
+        {
+          "uri": "textures/concrete_road_barrier_arm_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 619502,
+          "sha256": "b940847648012f2db8c24b16e07ad1e39b3bd33ea493203364deca209606e4b4"
+        }
+      ],
+      "primitives": [
+        {
+          "vertices": 31514,
+          "triangles": 60928,
+          "mode": 4,
+          "local_position_min": [
+            -0.774623453617096,
+            -0.008429879322648048,
+            -0.2947474718093872
+          ],
+          "local_position_max": [
+            0.7707335948944092,
+            0.8226187229156494,
+            0.3439931571483612
+          ],
+          "material": 0
+        }
+      ],
+      "nodes": [
+        {
+          "mesh": 0,
+          "name": "concrete_road_barrier"
+        }
+      ],
+      "extensions_required": [],
+      "state": "source_audited_pending_visual_and_runtime_QA"
+    },
+    {
+      "id": "fire_hydrant-1k-gltf",
+      "source": "https://polyhaven.com/a/fire_hydrant",
+      "license": "CC0-1.0",
+      "archive": "fire_hydrant-1k-gltf.zip",
+      "archive_bytes": 4946562,
+      "archive_sha256": "068b3d7d0c2caa4f19f5439bb7a7e1c60869922d72b282d1009577e3d911ed94",
+      "mesh_count": 10,
+      "node_count": 10,
+      "primitive_count": 14,
+      "mesh_definition_vertices": 52182,
+      "mesh_definition_triangles": 86316,
+      "materials": 2,
+      "images": [
+        {
+          "uri": "textures/fire_hydrant_nor_gl_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 490552,
+          "sha256": "f6786775276c7b48f0582fdd7c43984b63b15b7a8e0ea0e2f2af8cdab98c06d7"
+        },
+        {
+          "uri": "textures/fire_hydrant_diff_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 570746,
+          "sha256": "a3d0b8b6fcd8a39c8d5067f8ef95e3290053131887398f89baf57c1f8d24ab45"
+        },
+        {
+          "uri": "textures/fire_hydrant_arm_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 671743,
+          "sha256": "d15bf8fc6389ae48a1060a38057c2093469e62f585c8033d300b80af81d40f9d"
+        },
+        {
+          "uri": "textures/fire_hydrant_aged_nor_gl_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 543768,
+          "sha256": "6fadc78fd5d696bf594ff021aaf93a0c6aced761830f9aa6971c51b17c869c35"
+        },
+        {
+          "uri": "textures/fire_hydrant_aged_diff_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 629331,
+          "sha256": "3198cabcaf5107e59109bd07dfe8e4c87b3f0533173d10fafdaf86f8024a291e"
+        },
+        {
+          "uri": "textures/fire_hydrant_aged_arm_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 665642,
+          "sha256": "9c46b014735a4e8df5a80e4c030ddb321c9aeaa715ad4ea3eb60e6f0909c9d0a"
+        }
+      ],
+      "primitives": [
+        {
+          "vertices": 13990,
+          "triangles": 22888,
+          "mode": 4,
+          "local_position_min": [
+            -0.12785103917121887,
+            -0.0000887151836650446,
+            -0.12653666734695435
+          ],
+          "local_position_max": [
+            0.12630069255828857,
+            0.7993673086166382,
+            0.15721319615840912
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 1228,
+          "triangles": 2204,
+          "mode": 4,
+          "local_position_min": [
+            -0.12573182582855225,
+            0.30560681223869324,
+            0.106272853910923
+          ],
+          "local_position_max": [
+            0.12565623223781586,
+            0.5548654198646545,
+            0.1912069022655487
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 998,
+          "triangles": 1750,
+          "mode": 4,
+          "local_position_min": [
+            0.07580488920211792,
+            0.5226336717605591,
+            0.022913480177521706
+          ],
+          "local_position_max": [
+            0.1289990246295929,
+            0.5974385738372803,
+            0.09460797160863876
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 57,
+          "triangles": 70,
+          "mode": 4,
+          "local_position_min": [
+            0.1077723354101181,
+            0.5433560609817505,
+            0.05172242224216461
+          ],
+          "local_position_max": [
+            0.1328546702861786,
+            0.5746701955795288,
+            0.08414196223020554
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 992,
+          "triangles": 1740,
+          "mode": 4,
+          "local_position_min": [
+            -0.14176887273788452,
+            0.5081241726875305,
+            0.015759196132421494
+          ],
+          "local_position_max": [
+            -0.07492709159851074,
+            0.6084429621696472,
+            0.11020832508802414
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 65,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -0.14002074301242828,
+            0.5399725437164307,
+            0.05295499786734581
+          ],
+          "local_position_max": [
+            -0.11145898699760437,
+            0.5758379697799683,
+            0.08988629281520844
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 8761,
+          "triangles": 14426,
+          "mode": 4,
+          "local_position_min": [
+            -0.13079358637332916,
+            0.195121169090271,
+            0.04612365737557411
+          ],
+          "local_position_max": [
+            0.12316282838582993,
+            0.5796802639961243,
+            0.1688200682401657
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 13990,
+          "triangles": 22888,
+          "mode": 4,
+          "local_position_min": [
+            -0.12785103917121887,
+            -0.0000887151836650446,
+            -0.12653666734695435
+          ],
+          "local_position_max": [
+            0.12630069255828857,
+            0.7993673086166382,
+            0.15721319615840912
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1228,
+          "triangles": 2204,
+          "mode": 4,
+          "local_position_min": [
+            -0.12573182582855225,
+            0.30560681223869324,
+            0.106272853910923
+          ],
+          "local_position_max": [
+            0.12565623223781586,
+            0.5548654198646545,
+            0.1912069022655487
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 998,
+          "triangles": 1750,
+          "mode": 4,
+          "local_position_min": [
+            0.07580488920211792,
+            0.5226336717605591,
+            0.022913480177521706
+          ],
+          "local_position_max": [
+            0.1289990246295929,
+            0.5974385738372803,
+            0.09460797160863876
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 57,
+          "triangles": 70,
+          "mode": 4,
+          "local_position_min": [
+            0.1077723354101181,
+            0.5433560609817505,
+            0.05172242224216461
+          ],
+          "local_position_max": [
+            0.1328546702861786,
+            0.5746701955795288,
+            0.08414196223020554
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 992,
+          "triangles": 1740,
+          "mode": 4,
+          "local_position_min": [
+            -0.14176887273788452,
+            0.5081241726875305,
+            0.015759196132421494
+          ],
+          "local_position_max": [
+            -0.07492709159851074,
+            0.6084429621696472,
+            0.11020832508802414
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 65,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -0.14002074301242828,
+            0.5399725437164307,
+            0.05295499786734581
+          ],
+          "local_position_max": [
+            -0.11145898699760437,
+            0.5758379697799683,
+            0.08988629281520844
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 8761,
+          "triangles": 14426,
+          "mode": 4,
+          "local_position_min": [
+            -0.13079358637332916,
+            0.195121169090271,
+            0.04612365737557411
+          ],
+          "local_position_max": [
+            0.12316282838582993,
+            0.5796802639961243,
+            0.1688200682401657
+          ],
+          "material": 1
+        }
+      ],
+      "nodes": [
+        {
+          "mesh": 0,
+          "name": "fire_hydrant",
+          "translation": [
+            -0.30000001192092896,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 1,
+          "name": "fire_hydrant_cap_01",
+          "translation": [
+            -0.30000001192092896,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 2,
+          "name": "fire_hydrant_cap_02",
+          "translation": [
+            -0.30000001192092896,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 3,
+          "name": "fire_hydrant_cap_03",
+          "translation": [
+            -0.30000001192092896,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 4,
+          "name": "fire_hydrant_chain",
+          "translation": [
+            -0.30000001192092896,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 5,
+          "name": "fire_hydrant_aged",
+          "translation": [
+            0.30000001192092896,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 6,
+          "name": "fire_hydrant_cap_01_aged",
+          "translation": [
+            0.30000001192092896,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 7,
+          "name": "fire_hydrant_cap_02_aged",
+          "translation": [
+            0.30000001192092896,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 8,
+          "name": "fire_hydrant_cap_03_aged",
+          "translation": [
+            0.30000001192092896,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 9,
+          "name": "fire_hydrant_chain_aged",
+          "translation": [
+            0.30000001192092896,
+            0,
+            0
+          ]
+        }
+      ],
+      "extensions_required": [],
+      "state": "source_audited_pending_visual_and_runtime_QA"
+    },
+    {
+      "id": "painted_wooden_bench-1k-gltf",
+      "source": "https://polyhaven.com/a/painted_wooden_bench",
+      "license": "CC0-1.0",
+      "archive": "painted_wooden_bench-1k-gltf.zip",
+      "archive_bytes": 1970412,
+      "archive_sha256": "35393bc5455471678b4ca2e21e03cb0a720524188d62b6d4da1ad27536d191d1",
+      "mesh_count": 1,
+      "node_count": 1,
+      "primitive_count": 1,
+      "mesh_definition_vertices": 677,
+      "mesh_definition_triangles": 630,
+      "materials": 1,
+      "images": [
+        {
+          "uri": "textures/painted_wooden_bench_nor_gl_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 830104,
+          "sha256": "a0f53740d77fc61aac01de0b7e1ae6109445d1756839f739ae31fdf10c9911f2"
+        },
+        {
+          "uri": "textures/painted_wooden_bench_diff_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 545216,
+          "sha256": "9bc533313091ee71eaca5fa6334b71d27935d9d75311f64df6a53c28a67c435c"
+        },
+        {
+          "uri": "textures/painted_wooden_bench_arm_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 586040,
+          "sha256": "878785565eeff706b8f1e4db7e3d794a544e9cf0e56cee424d9a271ab4ead47e"
+        }
+      ],
+      "primitives": [
+        {
+          "vertices": 677,
+          "triangles": 630,
+          "mode": 4,
+          "local_position_min": [
+            -0.5760610699653625,
+            -0.0004994967021048069,
+            -0.25369879603385925
+          ],
+          "local_position_max": [
+            0.5888825058937073,
+            0.8887919783592224,
+            0.24284429848194122
+          ],
+          "material": 0
+        }
+      ],
+      "nodes": [
+        {
+          "mesh": 0,
+          "name": "painted_wooden_bench"
+        }
+      ],
+      "extensions_required": [],
+      "state": "source_audited_pending_visual_and_runtime_QA"
+    },
+    {
+      "id": "modular_urban_apartments_facade-1k-gltf",
+      "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+      "license": "CC0-1.0",
+      "archive": "modular_urban_apartments_facade-1k-gltf.zip",
+      "archive_bytes": 10776409,
+      "archive_sha256": "32a3ea5ba772521a032ad2f9844fbdba3552fb02d4d85ccfacc9b7a940ca174e",
+      "mesh_count": 147,
+      "node_count": 147,
+      "primitive_count": 193,
+      "mesh_definition_vertices": 206921,
+      "mesh_definition_triangles": 270045,
+      "materials": 5,
+      "images": [
+        {
+          "uri": "textures/modular_urban_apartments_facade_objects_nor_gl_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 544638,
+          "sha256": "e5bac0355cbacb09d4400398f7e5f159624fb0519d5c007b639da75e59137030"
+        },
+        {
+          "uri": "textures/modular_urban_apartments_facade_objects_diff_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 576336,
+          "sha256": "038083f96e63d92e6a30685f1a7f5b5b01a6448118dfecd6ed364d31088db7df"
+        },
+        {
+          "uri": "textures/modular_urban_apartments_facade_objects_arm_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 790231,
+          "sha256": "16c23388d22461b5fc8f2a879e5549bc1591d99e0da4f0c057fe2a49c458da38"
+        },
+        {
+          "uri": "textures/modular_urban_apartments_facade_trim_01_nor_gl_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 850037,
+          "sha256": "65cf274a67914590329b67eb6d926377d5aa45fa326afb91caa8781a30c99160"
+        },
+        {
+          "uri": "textures/modular_urban_apartments_facade_trim_01_diff_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 553769,
+          "sha256": "62510c9e167363da1ff101b03d0c7705c74cb0e20bb02fc7bc0596f9da26ac8c"
+        },
+        {
+          "uri": "textures/modular_urban_apartments_facade_trim_01_arm_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 651756,
+          "sha256": "b3fe0aa9389d827afa4a29e15842209a6d8dadb86eca9a0b462c2c9fe4f58987"
+        },
+        {
+          "uri": "textures/modular_urban_apartments_facade_trim_02_nor_gl_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 820776,
+          "sha256": "8a87d143725ec32951061b55935ffcef426755b0d11236d93e8b18cf94612498"
+        },
+        {
+          "uri": "textures/modular_urban_apartments_facade_trim_02_diff_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 499399,
+          "sha256": "10097392fa107eb3723fff229f1f9522dedd2f91e4bdc3eaac884325d42ddf8e"
+        },
+        {
+          "uri": "textures/modular_urban_apartments_facade_trim_02_arm_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 706292,
+          "sha256": "45a49a17b19b7d579237ec343b56ebee79ce1b06cb9d1179af8609d64ee1c27f"
+        },
+        {
+          "uri": "textures/modular_urban_apartments_facade_plaster_nor_gl_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 1003277,
+          "sha256": "79cebca9b98dcb62efc5474a2d236c98a34b7260b58a65db24e501acf60de66c"
+        },
+        {
+          "uri": "textures/modular_urban_apartments_facade_plaster_diff_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 519200,
+          "sha256": "aac6cb79d9a3f73ad360077a439e1b81b1e919d6ace658a27225b20858bcad3c"
+        },
+        {
+          "uri": "textures/modular_urban_apartments_facade_plaster_arm_1k.jpg",
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 533411,
+          "sha256": "71c2ab6cfe97411f0111e99658b88cd22946abc96a3ed67051e06dab8dde5cb8"
+        }
+      ],
+      "primitives": [
+        {
+          "vertices": 1758,
+          "triangles": 1352,
+          "mode": 4,
+          "local_position_min": [
+            -2.1617586612701416,
+            0,
+            -1.192966341972351
+          ],
+          "local_position_max": [
+            -0.8070333003997803,
+            2.809999704360962,
+            0.16175901889801025
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 16,
+          "triangles": 8,
+          "mode": 4,
+          "local_position_min": [
+            -1.6965258121490479,
+            2.1965720653533936,
+            -0.901586651802063
+          ],
+          "local_position_max": [
+            -1.0984140634536743,
+            2.312929630279541,
+            -0.30347496271133423
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1758,
+          "triangles": 1352,
+          "mode": 4,
+          "local_position_min": [
+            -2.2400028705596924,
+            0,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.7599970698356628,
+            2.809999704360962,
+            0.20000004768371582
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 16,
+          "triangles": 8,
+          "mode": 4,
+          "local_position_min": [
+            -1.9229295253753662,
+            2.1965720653533936,
+            -0.14500021934509277
+          ],
+          "local_position_max": [
+            -1.0770719051361084,
+            2.312929630279541,
+            -0.14500021934509277
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 2239,
+          "triangles": 1699,
+          "mode": 4,
+          "local_position_min": [
+            -2.5400009155273438,
+            0,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.4599951505661011,
+            2.809999704360962,
+            0.20000004768371582
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 24,
+          "triangles": 12,
+          "mode": 4,
+          "local_position_min": [
+            -2.2229268550872803,
+            2.1965720653533936,
+            -0.14500021934509277
+          ],
+          "local_position_max": [
+            -0.7770693302154541,
+            2.312929630279541,
+            -0.14500021934509277
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 2455,
+          "triangles": 1699,
+          "mode": 4,
+          "local_position_min": [
+            -2.873891592025757,
+            0,
+            -1.9050984382629395
+          ],
+          "local_position_max": [
+            -1.0949022769927979,
+            2.809999704360962,
+            -0.1261090636253357
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 24,
+          "triangles": 12,
+          "mode": 4,
+          "local_position_min": [
+            -2.408658027648926,
+            2.1965720653533936,
+            -1.6137181520462036
+          ],
+          "local_position_max": [
+            -1.3862824440002441,
+            2.312929630279541,
+            -0.591342568397522
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1004,
+          "triangles": 790,
+          "mode": 4,
+          "local_position_min": [
+            -1.3099998235702515,
+            9.5367431640625e-7,
+            -0.20000018179416656
+          ],
+          "local_position_max": [
+            -0.18999969959259033,
+            2.260000705718994,
+            0.029999949038028717
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 1004,
+          "triangles": 790,
+          "mode": 4,
+          "local_position_min": [
+            -2.809999942779541,
+            9.5367431640625e-7,
+            -0.20000018179416656
+          ],
+          "local_position_max": [
+            -1.6899996995925903,
+            2.260000705718994,
+            0.029999949038028717
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 1004,
+          "triangles": 790,
+          "mode": 4,
+          "local_position_min": [
+            -2.059999942779541,
+            9.5367431640625e-7,
+            -0.20000018179416656
+          ],
+          "local_position_max": [
+            -0.9399996995925903,
+            2.260000705718994,
+            0.029999949038028717
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 2216,
+          "triangles": 1623,
+          "mode": 4,
+          "local_position_min": [
+            -2.810009479522705,
+            -3.427267074584961e-7,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.18999969959259033,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -2.570000171661377,
+            0.5677520632743835,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -1.929999828338623,
+            2.0274810791015625,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 2124,
+          "triangles": 1583,
+          "mode": 4,
+          "local_position_min": [
+            -2.810009479522705,
+            9.5367431640625e-7,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.18999969959259033,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -2.570000171661377,
+            0.5677520632743835,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -1.929999828338623,
+            2.0274810791015625,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1573,
+          "triangles": 1101,
+          "mode": 4,
+          "local_position_min": [
+            -2.6399998664855957,
+            9.5367431640625e-7,
+            -0.21440011262893677
+          ],
+          "local_position_max": [
+            -0.18999969959259033,
+            2.260000705718994,
+            0.029999949038028717
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -2.570000171661377,
+            0.5677520632743835,
+            -0.18440011143684387
+          ],
+          "local_position_max": [
+            -1.929999828338623,
+            2.0274810791015625,
+            -0.13440018892288208
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 144,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -2.6700000762939453,
+            0.453000009059906,
+            -0.15952573716640472
+          ],
+          "local_position_max": [
+            -1.8299999237060547,
+            2.1376383304595947,
+            0.040474262088537216
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 2970,
+          "triangles": 2185,
+          "mode": 4,
+          "local_position_min": [
+            -2.810009479522705,
+            -3.427267074584961e-7,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.009997069835662842,
+            2.809999704360962,
+            0.20000004768371582
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 44,
+          "triangles": 22,
+          "mode": 4,
+          "local_position_min": [
+            -2.570000171661377,
+            0.5677520632743835,
+            -0.14500021934509277
+          ],
+          "local_position_max": [
+            -0.3270719051361084,
+            2.312929630279541,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 2878,
+          "triangles": 2145,
+          "mode": 4,
+          "local_position_min": [
+            -2.810009479522705,
+            0,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.009997069835662842,
+            2.809999704360962,
+            0.20000004768371582
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 44,
+          "triangles": 22,
+          "mode": 4,
+          "local_position_min": [
+            -2.570000171661377,
+            0.5677520632743835,
+            -0.14500021934509277
+          ],
+          "local_position_max": [
+            -0.3270719051361084,
+            2.312929630279541,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 2327,
+          "triangles": 1663,
+          "mode": 4,
+          "local_position_min": [
+            -2.6399998664855957,
+            0,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.009997069835662842,
+            2.809999704360962,
+            0.20000004768371582
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 44,
+          "triangles": 22,
+          "mode": 4,
+          "local_position_min": [
+            -2.570000171661377,
+            0.5677520632743835,
+            -0.18440011143684387
+          ],
+          "local_position_max": [
+            -0.3270719051361084,
+            2.312929630279541,
+            -0.13440018892288208
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 144,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -2.6700000762939453,
+            0.453000009059906,
+            -0.15952575206756592
+          ],
+          "local_position_max": [
+            -1.8299999237060547,
+            2.1376383304595947,
+            0.040474262088537216
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 1758,
+          "triangles": 1352,
+          "mode": 4,
+          "local_position_min": [
+            -2.9900028705596924,
+            0,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -1.5099971294403076,
+            2.809999704360962,
+            0.20000004768371582
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 16,
+          "triangles": 8,
+          "mode": 4,
+          "local_position_min": [
+            -2.672929525375366,
+            2.1965720653533936,
+            -0.14500021934509277
+          ],
+          "local_position_max": [
+            -1.8270719051361084,
+            2.312929630279541,
+            -0.14500021934509277
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1758,
+          "triangles": 1352,
+          "mode": 4,
+          "local_position_min": [
+            -1.4900028705596924,
+            0,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.009997069835662842,
+            2.809999704360962,
+            0.20000004768371582
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 16,
+          "triangles": 8,
+          "mode": 4,
+          "local_position_min": [
+            -1.1729295253753662,
+            2.1965720653533936,
+            -0.14500021934509277
+          ],
+          "local_position_max": [
+            -0.3270719051361084,
+            2.312929630279541,
+            -0.14500021934509277
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 2216,
+          "triangles": 1623,
+          "mode": 4,
+          "local_position_min": [
+            -2.809999942779541,
+            -3.427267074584961e-7,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.18999040126800537,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -1.070000171661377,
+            0.5677520632743835,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -0.42999982833862305,
+            2.0274810791015625,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 2970,
+          "triangles": 2185,
+          "mode": 4,
+          "local_position_min": [
+            -2.9900028705596924,
+            -3.427267074584961e-7,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.18999040126800537,
+            2.809999704360962,
+            0.20000004768371582
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 44,
+          "triangles": 22,
+          "mode": 4,
+          "local_position_min": [
+            -2.672929525375366,
+            0.5677520632743835,
+            -0.14500021934509277
+          ],
+          "local_position_max": [
+            -0.42999982833862305,
+            2.312929630279541,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 2124,
+          "triangles": 1583,
+          "mode": 4,
+          "local_position_min": [
+            -2.809999942779541,
+            9.5367431640625e-7,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.18999040126800537,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -1.070000171661377,
+            0.5677520632743835,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -0.42999982833862305,
+            2.0274810791015625,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 2878,
+          "triangles": 2145,
+          "mode": 4,
+          "local_position_min": [
+            -2.9900028705596924,
+            0,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.18999040126800537,
+            2.809999704360962,
+            0.20000004768371582
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 44,
+          "triangles": 22,
+          "mode": 4,
+          "local_position_min": [
+            -2.672929525375366,
+            0.5677520632743835,
+            -0.14500021934509277
+          ],
+          "local_position_max": [
+            -0.42999982833862305,
+            2.312929630279541,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1573,
+          "triangles": 1101,
+          "mode": 4,
+          "local_position_min": [
+            -2.809999942779541,
+            9.5367431640625e-7,
+            -0.21440011262893677
+          ],
+          "local_position_max": [
+            -0.36000001430511475,
+            2.260000705718994,
+            0.029999949038028717
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -1.070000171661377,
+            0.5677520632743835,
+            -0.18440011143684387
+          ],
+          "local_position_max": [
+            -0.42999982833862305,
+            2.0274810791015625,
+            -0.13440018892288208
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 144,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -1.1700000762939453,
+            0.453000009059906,
+            -0.15952575206756592
+          ],
+          "local_position_max": [
+            -0.3299999237060547,
+            2.1376383304595947,
+            0.0404742956161499
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 2327,
+          "triangles": 1663,
+          "mode": 4,
+          "local_position_min": [
+            -2.9900028705596924,
+            0,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.36000001430511475,
+            2.809999704360962,
+            0.20000004768371582
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 44,
+          "triangles": 22,
+          "mode": 4,
+          "local_position_min": [
+            -2.672929525375366,
+            0.5677520632743835,
+            -0.18440011143684387
+          ],
+          "local_position_max": [
+            -0.42999982833862305,
+            2.312929630279541,
+            -0.13440018892288208
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 144,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -1.1700000762939453,
+            0.453000009059906,
+            -0.15952573716640472
+          ],
+          "local_position_max": [
+            -0.3299999237060547,
+            2.1376383304595947,
+            0.040474262088537216
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 146,
+          "triangles": 90,
+          "mode": 4,
+          "local_position_min": [
+            3.8743019104003906e-7,
+            -4.76837158203125e-7,
+            -0.09999994933605194
+          ],
+          "local_position_max": [
+            0.1400003731250763,
+            0.19999997317790985,
+            0.0400000624358654
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 144,
+          "triangles": 90,
+          "mode": 4,
+          "local_position_min": [
+            -0.13999846577644348,
+            -4.76837158203125e-7,
+            -0.09999994933605194
+          ],
+          "local_position_max": [
+            0.000001519918441772461,
+            0.19999997317790985,
+            0.0400000624358654
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 30,
+          "triangles": 18,
+          "mode": 4,
+          "local_position_min": [
+            -3,
+            -4.76837158203125e-7,
+            0
+          ],
+          "local_position_max": [
+            0,
+            0.19999949634075165,
+            0.03999999910593033
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 267,
+          "triangles": 180,
+          "mode": 4,
+          "local_position_min": [
+            -3.0399999618530273,
+            -4.76837158203125e-7,
+            -2.999999523162842
+          ],
+          "local_position_max": [
+            0,
+            0.19999997317790985,
+            0.04000047594308853
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 259,
+          "triangles": 180,
+          "mode": 4,
+          "local_position_min": [
+            -2.0399980545043945,
+            -4.76837158203125e-7,
+            -1.9999994039535522
+          ],
+          "local_position_max": [
+            0.0000019073486328125,
+            0.19999973475933075,
+            0.04000059515237808
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 148,
+          "triangles": 90,
+          "mode": 4,
+          "local_position_min": [
+            -3.0399999618530273,
+            -2.980232238769531e-7,
+            -3
+          ],
+          "local_position_max": [
+            2.384185791015625e-7,
+            0.20000015199184418,
+            0.04000008478760719
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 146,
+          "triangles": 90,
+          "mode": 4,
+          "local_position_min": [
+            -3,
+            1.7881393432617188e-7,
+            -3
+          ],
+          "local_position_max": [
+            1.3113422880906e-7,
+            0.20000015199184418,
+            0
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 148,
+          "triangles": 90,
+          "mode": 4,
+          "local_position_min": [
+            -2.0399999618530273,
+            -5.364418029785156e-7,
+            -2
+          ],
+          "local_position_max": [
+            2.384185791015625e-7,
+            0.19999991357326508,
+            0.040000010281801224
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 140,
+          "triangles": 90,
+          "mode": 4,
+          "local_position_min": [
+            -2,
+            -1.4901161193847656e-7,
+            -2
+          ],
+          "local_position_max": [
+            1.7484560999037058e-7,
+            0.1999998241662979,
+            0
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 112,
+          "triangles": 56,
+          "mode": 4,
+          "local_position_min": [
+            -0.2474873661994934,
+            -2.384185791015625e-7,
+            -0.17677634954452515
+          ],
+          "local_position_max": [
+            0.24999885261058807,
+            0.19999989867210388,
+            0.09999998658895493
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 112,
+          "triangles": 56,
+          "mode": 4,
+          "local_position_min": [
+            -0.09999995678663254,
+            -2.384185791015625e-7,
+            -0.24999909102916718
+          ],
+          "local_position_max": [
+            0.2500000596046448,
+            0.19999989867210388,
+            0.10000067204236984
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 84,
+          "triangles": 42,
+          "mode": 4,
+          "local_position_min": [
+            -0.17500118911266327,
+            -2.384185791015625e-7,
+            0
+          ],
+          "local_position_max": [
+            0.17499785125255585,
+            0.19999989867210388,
+            0.09999994933605194
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 174,
+          "triangles": 98,
+          "mode": 4,
+          "local_position_min": [
+            -0.34999901056289673,
+            -4.76837158203125e-7,
+            0.000001430511474609375
+          ],
+          "local_position_max": [
+            7.003545761108398e-7,
+            0.19999957084655762,
+            0.34999996423721313
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 2198,
+          "triangles": 1500,
+          "mode": 4,
+          "local_position_min": [
+            -3.330000162124634,
+            0,
+            -2.999999523162842
+          ],
+          "local_position_max": [
+            -2.384185791015625e-7,
+            0.75,
+            0.3300004005432129
+          ],
+          "material": 3
+        },
+        {
+          "vertices": 1003,
+          "triangles": 684,
+          "mode": 4,
+          "local_position_min": [
+            -3.000001907348633,
+            0,
+            -0.09999996423721313
+          ],
+          "local_position_max": [
+            -2.384185791015625e-7,
+            0.75,
+            0.33000001311302185
+          ],
+          "material": 3
+        },
+        {
+          "vertices": 1759,
+          "triangles": 1194,
+          "mode": 4,
+          "local_position_min": [
+            -2.3299973011016846,
+            0,
+            -1.9999994039535522
+          ],
+          "local_position_max": [
+            0.0000026226043701171875,
+            0.75,
+            0.33000051975250244
+          ],
+          "material": 3
+        },
+        {
+          "vertices": 631,
+          "triangles": 442,
+          "mode": 4,
+          "local_position_min": [
+            0,
+            0,
+            -0.10000011324882507
+          ],
+          "local_position_max": [
+            0.4300003945827484,
+            0.75,
+            0.33000004291534424
+          ],
+          "material": 3
+        },
+        {
+          "vertices": 631,
+          "triangles": 442,
+          "mode": 4,
+          "local_position_min": [
+            -0.4299984872341156,
+            0,
+            -0.10000011324882507
+          ],
+          "local_position_max": [
+            0.0000019073486328125,
+            0.75,
+            0.33000004291534424
+          ],
+          "material": 3
+        },
+        {
+          "vertices": 2491,
+          "triangles": 1700,
+          "mode": 4,
+          "local_position_min": [
+            -3.3300018310546875,
+            0,
+            -3.000001907348633
+          ],
+          "local_position_max": [
+            -2.384185791015625e-7,
+            0.75,
+            0.33000001311302185
+          ],
+          "material": 3
+        },
+        {
+          "vertices": 2314,
+          "triangles": 1554,
+          "mode": 4,
+          "local_position_min": [
+            -3.000001907348633,
+            0,
+            -3.1000027656555176
+          ],
+          "local_position_max": [
+            0.10000169277191162,
+            0.75,
+            0
+          ],
+          "material": 3
+        },
+        {
+          "vertices": 1908,
+          "triangles": 1292,
+          "mode": 4,
+          "local_position_min": [
+            -2.3300018310546875,
+            -2.384185791015625e-7,
+            -2.000001907348633
+          ],
+          "local_position_max": [
+            -0.0000011920928955078125,
+            0.7499997615814209,
+            0.32999998331069946
+          ],
+          "material": 3
+        },
+        {
+          "vertices": 1730,
+          "triangles": 1146,
+          "mode": 4,
+          "local_position_min": [
+            -2.000001907348633,
+            -2.384185791015625e-7,
+            -2.1000027656555176
+          ],
+          "local_position_max": [
+            0.10000169277191162,
+            0.7499997615814209,
+            -0.0000010728836059570312
+          ],
+          "material": 3
+        },
+        {
+          "vertices": 734,
+          "triangles": 486,
+          "mode": 4,
+          "local_position_min": [
+            -0.35499992966651917,
+            -0.054999999701976776,
+            -0.09999994933605194
+          ],
+          "local_position_max": [
+            0.3549998998641968,
+            0.7799999713897705,
+            0.42500004172325134
+          ],
+          "material": 3
+        },
+        {
+          "vertices": 912,
+          "triangles": 634,
+          "mode": 4,
+          "local_position_min": [
+            -0.4249999523162842,
+            -0.054999999701976776,
+            -0.4300007224082947
+          ],
+          "local_position_max": [
+            0.4300006926059723,
+            0.7800000309944153,
+            0.4249998927116394
+          ],
+          "material": 3
+        },
+        {
+          "vertices": 949,
+          "triangles": 634,
+          "mode": 4,
+          "local_position_min": [
+            -0.6260334253311157,
+            -0.05500000715255737,
+            -0.4013808071613312
+          ],
+          "local_position_max": [
+            0.44605669379234314,
+            0.7800000905990601,
+            0.4243406057357788
+          ],
+          "material": 3
+        },
+        {
+          "vertices": 956,
+          "triangles": 680,
+          "mode": 4,
+          "local_position_min": [
+            -0.5300005674362183,
+            -0.05500030517578125,
+            -0.09999915957450867
+          ],
+          "local_position_max": [
+            0.1000024601817131,
+            0.7799992561340332,
+            0.5300024747848511
+          ],
+          "material": 3
+        },
+        {
+          "vertices": 68,
+          "triangles": 40,
+          "mode": 4,
+          "local_position_min": [
+            -0.0000015795230865478516,
+            2.011675803714752e-8,
+            -0.03999997675418854
+          ],
+          "local_position_max": [
+            0.13999851047992706,
+            0.5,
+            0.0400003045797348
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 68,
+          "triangles": 40,
+          "mode": 4,
+          "local_position_min": [
+            -0.14000029861927032,
+            2.011675803714752e-8,
+            -0.03999999165534973
+          ],
+          "local_position_max": [
+            0,
+            0.5,
+            0.040000032633543015
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 91,
+          "triangles": 48,
+          "mode": 4,
+          "local_position_min": [
+            -2.999998092651367,
+            2.011675803714752e-8,
+            -0.03999999165534973
+          ],
+          "local_position_max": [
+            0.0000019073486328125,
+            0.5,
+            0.0400003120303154
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 95,
+          "triangles": 48,
+          "mode": 4,
+          "local_position_min": [
+            -3,
+            2.011675803714752e-8,
+            -0.03999999165534973
+          ],
+          "local_position_max": [
+            0,
+            0.5,
+            0.0400003120303154
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 120,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -3.0399999618530273,
+            2.011675803714752e-8,
+            -3.000000238418579
+          ],
+          "local_position_max": [
+            7.816204890894081e-15,
+            0.5000000596046448,
+            0.04000002145767212
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 128,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -2.0399999618530273,
+            2.011675803714752e-8,
+            -1.9999998807907104
+          ],
+          "local_position_max": [
+            0,
+            0.5,
+            0.040000200271606445
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 95,
+          "triangles": 48,
+          "mode": 4,
+          "local_position_min": [
+            -3,
+            2.011675803714752e-8,
+            -0.03999999165534973
+          ],
+          "local_position_max": [
+            0,
+            0.5,
+            0.0400003120303154
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 80,
+          "triangles": 40,
+          "mode": 4,
+          "local_position_min": [
+            -3,
+            2.011675803714752e-8,
+            -0.03999999165534973
+          ],
+          "local_position_max": [
+            0,
+            0.5000000596046448,
+            0.0400003120303154
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 80,
+          "triangles": 40,
+          "mode": 4,
+          "local_position_min": [
+            -3.0000014305114746,
+            2.011675803714752e-8,
+            -0.03999999165534973
+          ],
+          "local_position_max": [
+            0,
+            0.5,
+            0.0400003120303154
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 136,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -3.0000016689300537,
+            2.011675803714752e-8,
+            -0.03999999165534973
+          ],
+          "local_position_max": [
+            0,
+            0.5,
+            0.0400003045797348
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 16,
+          "triangles": 8,
+          "mode": 4,
+          "local_position_min": [
+            -3,
+            2.011675803714752e-8,
+            0
+          ],
+          "local_position_max": [
+            0,
+            0.5,
+            0.040000032633543015
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 120,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -3.0399999618530273,
+            2.011675803714752e-8,
+            -2.999999523162842
+          ],
+          "local_position_max": [
+            -2.384185791015625e-7,
+            0.5,
+            0.04000067710876465
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 112,
+          "triangles": 72,
+          "mode": 4,
+          "local_position_min": [
+            -2.0399999618530273,
+            2.011675803714752e-8,
+            -1.9999995231628418
+          ],
+          "local_position_max": [
+            -1.1920928955078125e-7,
+            0.5,
+            0.0400005578994751
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 68,
+          "triangles": 40,
+          "mode": 4,
+          "local_position_min": [
+            -3.0400004386901855,
+            2.011675803714752e-8,
+            -3
+          ],
+          "local_position_max": [
+            0,
+            0.5,
+            0.040000058710575104
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 68,
+          "triangles": 40,
+          "mode": 4,
+          "local_position_min": [
+            -3,
+            2.011675803714752e-8,
+            -3.000000238418579
+          ],
+          "local_position_max": [
+            -5.390029400587082e-8,
+            0.5,
+            0
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 68,
+          "triangles": 40,
+          "mode": 4,
+          "local_position_min": [
+            -2.0400004386901855,
+            1.3932604758792877e-7,
+            -2
+          ],
+          "local_position_max": [
+            0,
+            0.5000001192092896,
+            0.04000004380941391
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 68,
+          "triangles": 40,
+          "mode": 4,
+          "local_position_min": [
+            -2,
+            1.3932604758792877e-7,
+            -2.000000238418579
+          ],
+          "local_position_max": [
+            -5.366746336221695e-8,
+            0.5000001192092896,
+            0
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 92,
+          "triangles": 50,
+          "mode": 4,
+          "local_position_min": [
+            -0.19999967515468597,
+            3.725290298461914e-9,
+            4.76837158203125e-7
+          ],
+          "local_position_max": [
+            0.19999967515468597,
+            0.5399999618530273,
+            0.13000042736530304
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 123,
+          "triangles": 68,
+          "mode": 4,
+          "local_position_min": [
+            -0.28991374373435974,
+            -9.377020271372771e-10,
+            -0.21920277178287506
+          ],
+          "local_position_max": [
+            0.2799988389015198,
+            0.5399999618530273,
+            0.12999998033046722
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 123,
+          "triangles": 68,
+          "mode": 4,
+          "local_position_min": [
+            -0.12999995052814484,
+            7.450581818169155e-10,
+            -0.27999910712242126
+          ],
+          "local_position_max": [
+            0.28000006079673767,
+            0.5399999618530273,
+            0.13000068068504333
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 204,
+          "triangles": 122,
+          "mode": 4,
+          "local_position_min": [
+            -0.3799990117549896,
+            8.338372214922174e-10,
+            0.000001430511474609375
+          ],
+          "local_position_max": [
+            7.003545761108398e-7,
+            0.5399999022483826,
+            0.37999996542930603
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 1275,
+          "triangles": 2256,
+          "mode": 4,
+          "local_position_min": [
+            -2.99999737739563,
+            0,
+            4.371138828673793e-8
+          ],
+          "local_position_max": [
+            8.344651405423065e-7,
+            3.000000476837158,
+            4.3711395392165286e-8
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 3152,
+          "triangles": 5736,
+          "mode": 4,
+          "local_position_min": [
+            -3.0000014305114746,
+            0,
+            -2.999999761581421
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            6.490946589110536e-7
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2660,
+          "triangles": 4800,
+          "mode": 4,
+          "local_position_min": [
+            -2.0000009536743164,
+            0,
+            -1.9999996423721313
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            6.451659828599077e-7
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 3653,
+          "triangles": 6696,
+          "mode": 4,
+          "local_position_min": [
+            -3.0000009536743164,
+            0,
+            -2.999999761581421
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            6.453693686125916e-7
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2927,
+          "triangles": 5312,
+          "mode": 4,
+          "local_position_min": [
+            -2.0000009536743164,
+            0,
+            -1.9999996423721313
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            6.453693686125916e-7
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1647,
+          "triangles": 2944,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1636,
+          "triangles": 2944,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2924,
+          "triangles": 5312,
+          "mode": 4,
+          "local_position_min": [
+            -2.0000009536743164,
+            0,
+            -1.9999996423721313
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            6.449222951232514e-7
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 3653,
+          "triangles": 6696,
+          "mode": 4,
+          "local_position_min": [
+            -3.0000009536743164,
+            0,
+            -2.999999761581421
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            6.453693686125916e-7
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2489,
+          "triangles": 4608,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -0.18000012636184692
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 3035,
+          "triangles": 5504,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -0.1800001561641693
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1696,
+          "triangles": 2944,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1676,
+          "triangles": 2944,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1778,
+          "triangles": 3264,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            4.3711395392165286e-8
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1904,
+          "triangles": 3520,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2036,
+          "triangles": 3776,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2702,
+          "triangles": 5056,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -0.18000012636184692
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2036,
+          "triangles": 3776,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2700,
+          "triangles": 5056,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -0.18000014126300812
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2050,
+          "triangles": 3776,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2041,
+          "triangles": 3776,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2737,
+          "triangles": 5056,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -0.1800001561641693
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2046,
+          "triangles": 3776,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2038,
+          "triangles": 3776,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1906,
+          "triangles": 3520,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1906,
+          "triangles": 3520,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2207,
+          "triangles": 3968,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -0.18000014126300812
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1552,
+          "triangles": 2688,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1544,
+          "triangles": 2688,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1544,
+          "triangles": 2688,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1554,
+          "triangles": 2688,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2204,
+          "triangles": 3968,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -0.18000014126300812
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2083,
+          "triangles": 3712,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -0.18000014126300812
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1426,
+          "triangles": 2432,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            4.3711395392165286e-8
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1416,
+          "triangles": 2432,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            4.3711395392165286e-8
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2073,
+          "triangles": 3712,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -0.18000014126300812
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1422,
+          "triangles": 2432,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -4.3711395392165286e-8
+          ],
+          "local_position_max": [
+            1.1920930376163597e-7,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1415,
+          "triangles": 2432,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -4.3711395392165286e-8
+          ],
+          "local_position_max": [
+            1.1920930376163597e-7,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 2401,
+          "triangles": 4608,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 4361,
+          "triangles": 8256,
+          "mode": 4,
+          "local_position_min": [
+            -3.0000014305114746,
+            0,
+            -2.999999761581421
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            6.490946589110536e-7
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 3283,
+          "triangles": 6144,
+          "mode": 4,
+          "local_position_min": [
+            -2.0000009536743164,
+            0,
+            -1.9999996423721313
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            6.451659828599077e-7
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 4802,
+          "triangles": 9216,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -3.000000476837158
+          ],
+          "local_position_max": [
+            -5.7320570307688255e-15,
+            3.000000476837158,
+            1.3113418617649586e-7
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 4802,
+          "triangles": 9216,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -3.0000007152557373
+          ],
+          "local_position_max": [
+            9.536744300930877e-7,
+            3.000000476837158,
+            -2.690601376680729e-13
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 3234,
+          "triangles": 6144,
+          "mode": 4,
+          "local_position_min": [
+            -2.000000238418579,
+            5.960465188081798e-8,
+            -2.000000238418579
+          ],
+          "local_position_max": [
+            -2.518670891627265e-15,
+            3.000000476837158,
+            5.7620482607489976e-8
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 3234,
+          "triangles": 6144,
+          "mode": 4,
+          "local_position_min": [
+            -1.9999998807907104,
+            5.960465188081798e-8,
+            -2.000000238418579
+          ],
+          "local_position_max": [
+            0.0000012795157999789808,
+            3.000000476837158,
+            -3.609897753983904e-13
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1775,
+          "triangles": 3264,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            3.000000476837158,
+            4.3711395392165286e-8
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 1780,
+          "triangles": 3264,
+          "mode": 4,
+          "local_position_min": [
+            -3.000000476837158,
+            0,
+            -4.371139183945161e-8
+          ],
+          "local_position_max": [
+            1.1920930376163597e-7,
+            3.000000476837158,
+            0
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 591,
+          "triangles": 576,
+          "mode": 4,
+          "local_position_min": [
+            -0.1726345270872116,
+            0,
+            -0.14142106473445892
+          ],
+          "local_position_max": [
+            0.1999988555908203,
+            3,
+            0.049999989569187164
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 635,
+          "triangles": 576,
+          "mode": 4,
+          "local_position_min": [
+            -0.04999995604157448,
+            0,
+            -0.19999909400939941
+          ],
+          "local_position_max": [
+            0.20000004768371582,
+            3,
+            0.05000067502260208
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 601,
+          "triangles": 576,
+          "mode": 4,
+          "local_position_min": [
+            -0.2999989986419678,
+            0,
+            0.000001430511474609375
+          ],
+          "local_position_max": [
+            7.003545761108398e-7,
+            2.999999761581421,
+            0.2999999523162842
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 505,
+          "triangles": 384,
+          "mode": 4,
+          "local_position_min": [
+            -0.12499966472387314,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0.12500013411045074,
+            3,
+            0.04999995231628418
+          ],
+          "material": 4
+        },
+        {
+          "vertices": 53,
+          "triangles": 38,
+          "mode": 4,
+          "local_position_min": [
+            -4.209055148862717e-8,
+            -5.551115123125783e-17,
+            -8.742276236262114e-9
+          ],
+          "local_position_max": [
+            0.20000006258487701,
+            0.75,
+            0.2000000923871994
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 53,
+          "triangles": 38,
+          "mode": 4,
+          "local_position_min": [
+            -0.20000006258487701,
+            -1.0232269175906275e-16,
+            -8.742276236262114e-9
+          ],
+          "local_position_max": [
+            4.190951585769653e-8,
+            0.75,
+            0.2000000923871994
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 10,
+          "triangles": 8,
+          "mode": 4,
+          "local_position_min": [
+            -3,
+            0,
+            0
+          ],
+          "local_position_max": [
+            0,
+            0.75,
+            0.20000000298023224
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 101,
+          "triangles": 64,
+          "mode": 4,
+          "local_position_min": [
+            -3.1999995708465576,
+            0,
+            -2.999999761581421
+          ],
+          "local_position_max": [
+            0,
+            0.75,
+            0.20000047981739044
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 89,
+          "triangles": 64,
+          "mode": 4,
+          "local_position_min": [
+            -2.199997663497925,
+            0,
+            -1.9999994039535522
+          ],
+          "local_position_max": [
+            0.0000019073486328125,
+            0.75,
+            0.20000059902668
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 54,
+          "triangles": 40,
+          "mode": 4,
+          "local_position_min": [
+            -3,
+            0,
+            -3
+          ],
+          "local_position_max": [
+            7.152958403366938e-8,
+            0.75,
+            0
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 70,
+          "triangles": 40,
+          "mode": 4,
+          "local_position_min": [
+            -3.200000047683716,
+            -2.7755575615628914e-17,
+            -3
+          ],
+          "local_position_max": [
+            0,
+            0.75,
+            0.20000004768371582
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 56,
+          "triangles": 40,
+          "mode": 4,
+          "local_position_min": [
+            -2,
+            2.384185791015625e-7,
+            -2
+          ],
+          "local_position_max": [
+            1.1524097232040731e-7,
+            0.7500002384185791,
+            0
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 68,
+          "triangles": 40,
+          "mode": 4,
+          "local_position_min": [
+            -2.200000047683716,
+            2.384185791015625e-7,
+            -2
+          ],
+          "local_position_max": [
+            0,
+            0.7500002384185791,
+            0.20000001788139343
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 1835,
+          "triangles": 1236,
+          "mode": 4,
+          "local_position_min": [
+            -2.560009479522705,
+            0.29999980330467224,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.4399905204772949,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 56,
+          "triangles": 28,
+          "mode": 4,
+          "local_position_min": [
+            -2.314870834350586,
+            0.5677516460418701,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -0.6848678588867188,
+            2.027482271194458,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1120,
+          "triangles": 793,
+          "mode": 4,
+          "local_position_min": [
+            -1.999781608581543,
+            0.29999980330467224,
+            -1.0656869411468506
+          ],
+          "local_position_max": [
+            -0.9343125224113464,
+            2.299999475479126,
+            -0.00021797418594360352
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -1.6665942668914795,
+            0.5677520632743835,
+            -0.8213090300559998
+          ],
+          "local_position_max": [
+            -1.1786904335021973,
+            2.0274810791015625,
+            -0.33340519666671753
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1835,
+          "triangles": 1236,
+          "mode": 4,
+          "local_position_min": [
+            -2.8179798126220703,
+            0.29999980330467224,
+            -1.8838847875595093
+          ],
+          "local_position_max": [
+            -1.0454039573669434,
+            2.299999475479126,
+            -0.11130887269973755
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 56,
+          "triangles": 28,
+          "mode": 4,
+          "local_position_min": [
+            -2.4811654090881348,
+            0.5677516460418701,
+            -1.6358797550201416
+          ],
+          "local_position_max": [
+            -1.2932238578796387,
+            2.027482271194458,
+            -0.44793832302093506
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 2083,
+          "triangles": 1380,
+          "mode": 4,
+          "local_position_min": [
+            -2.560009479522705,
+            -3.427267074584961e-7,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.4399905204772949,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 56,
+          "triangles": 28,
+          "mode": 4,
+          "local_position_min": [
+            -2.314870834350586,
+            0.5677516460418701,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -0.6848678588867188,
+            2.027482271194458,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1212,
+          "triangles": 833,
+          "mode": 4,
+          "local_position_min": [
+            -1.999781608581543,
+            -3.427267074584961e-7,
+            -1.0656869411468506
+          ],
+          "local_position_max": [
+            -0.9343125224113464,
+            2.299999475479126,
+            -0.00021797418594360352
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -1.6665942668914795,
+            0.5677520632743835,
+            -0.8213090300559998
+          ],
+          "local_position_max": [
+            -1.1786904335021973,
+            2.0274810791015625,
+            -0.33340519666671753
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 2083,
+          "triangles": 1380,
+          "mode": 4,
+          "local_position_min": [
+            -2.853334903717041,
+            -3.427267074584961e-7,
+            -1.919240117073059
+          ],
+          "local_position_max": [
+            -1.0807592868804932,
+            2.299999475479126,
+            -0.14666414260864258
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 56,
+          "triangles": 28,
+          "mode": 4,
+          "local_position_min": [
+            -2.5165207386016846,
+            0.5677516460418701,
+            -1.6712350845336914
+          ],
+          "local_position_max": [
+            -1.328579306602478,
+            2.027482271194458,
+            -0.48329371213912964
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1138,
+          "triangles": 622,
+          "mode": 4,
+          "local_position_min": [
+            -2.3406195640563965,
+            0.4972819685935974,
+            -0.164400115609169
+          ],
+          "local_position_max": [
+            -0.6587443351745605,
+            2.0979528427124023,
+            -0.05000019073486328
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 56,
+          "triangles": 28,
+          "mode": 4,
+          "local_position_min": [
+            -2.2651796340942383,
+            0.5677516460418701,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -0.7342414855957031,
+            2.027482271194458,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 150,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -2.370000123977661,
+            0.453000009059906,
+            -0.15952573716640472
+          ],
+          "local_position_max": [
+            -0.630000114440918,
+            2.1376383304595947,
+            0.040474262088537216
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 2240,
+          "triangles": 1586,
+          "mode": 4,
+          "local_position_min": [
+            -2.810009479522705,
+            0.29999980330467224,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.18999040126800537,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 56,
+          "triangles": 28,
+          "mode": 4,
+          "local_position_min": [
+            -2.570000171661377,
+            0.5677520632743835,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -0.42999982833862305,
+            2.0274810791015625,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 2424,
+          "triangles": 1666,
+          "mode": 4,
+          "local_position_min": [
+            -2.810009479522705,
+            -3.427267074584961e-7,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.18999040126800537,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 56,
+          "triangles": 28,
+          "mode": 4,
+          "local_position_min": [
+            -2.570000171661377,
+            0.5677520632743835,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -0.42999982833862305,
+            2.0274810791015625,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 288,
+          "triangles": 160,
+          "mode": 4,
+          "local_position_min": [
+            -2.6700000762939453,
+            0.453000009059906,
+            -0.15952573716640472
+          ],
+          "local_position_max": [
+            -0.33000004291534424,
+            2.1376383304595947,
+            0.040474262088537216
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 1138,
+          "triangles": 622,
+          "mode": 4,
+          "local_position_min": [
+            -2.6399998664855957,
+            0.4972824454307556,
+            -0.21440011262893677
+          ],
+          "local_position_max": [
+            -0.36000001430511475,
+            2.0979514122009277,
+            -0.10000018775463104
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 56,
+          "triangles": 28,
+          "mode": 4,
+          "local_position_min": [
+            -2.570000171661377,
+            0.5677520632743835,
+            -0.18440011143684387
+          ],
+          "local_position_max": [
+            -0.42999982833862305,
+            2.0274810791015625,
+            -0.13440018892288208
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1120,
+          "triangles": 793,
+          "mode": 4,
+          "local_position_min": [
+            -1.3100095987319946,
+            0.29999980330467224,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.18999040126800537,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -1.070000171661377,
+            0.5677520632743835,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -0.42999982833862305,
+            2.0274810791015625,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1212,
+          "triangles": 833,
+          "mode": 4,
+          "local_position_min": [
+            -1.3100095987319946,
+            -3.427267074584961e-7,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.18999040126800537,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -1.070000171661377,
+            0.5677520632743835,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -0.42999982833862305,
+            2.0274810791015625,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 144,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -1.1700000762939453,
+            0.453000009059906,
+            -0.15952573716640472
+          ],
+          "local_position_max": [
+            -0.3299999237060547,
+            2.1376383304595947,
+            0.040474262088537216
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 569,
+          "triangles": 311,
+          "mode": 4,
+          "local_position_min": [
+            -1.1399999856948853,
+            0.4972824454307556,
+            -0.21440011262893677
+          ],
+          "local_position_max": [
+            -0.36000001430511475,
+            2.0979514122009277,
+            -0.10000018775463104
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -1.070000171661377,
+            0.5677520632743835,
+            -0.18440011143684387
+          ],
+          "local_position_max": [
+            -0.42999982833862305,
+            2.0274810791015625,
+            -0.13440018892288208
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1120,
+          "triangles": 793,
+          "mode": 4,
+          "local_position_min": [
+            -2.810009479522705,
+            0.29999980330467224,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -1.6899904012680054,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -2.570000171661377,
+            0.5677520632743835,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -1.929999828338623,
+            2.0274810791015625,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1212,
+          "triangles": 833,
+          "mode": 4,
+          "local_position_min": [
+            -2.810009479522705,
+            -3.427267074584961e-7,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -1.6899904012680054,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -2.570000171661377,
+            0.5677520632743835,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -1.929999828338623,
+            2.0274810791015625,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 144,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -2.6700000762939453,
+            0.453000009059906,
+            -0.15952575206756592
+          ],
+          "local_position_max": [
+            -1.8299999237060547,
+            2.1376383304595947,
+            0.0404742956161499
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 569,
+          "triangles": 311,
+          "mode": 4,
+          "local_position_min": [
+            -2.6399998664855957,
+            0.4972824454307556,
+            -0.21440011262893677
+          ],
+          "local_position_max": [
+            -1.8600000143051147,
+            2.0979514122009277,
+            -0.10000018775463104
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -2.570000171661377,
+            0.5677520632743835,
+            -0.18440011143684387
+          ],
+          "local_position_max": [
+            -1.929999828338623,
+            2.0274810791015625,
+            -0.13440018892288208
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1120,
+          "triangles": 793,
+          "mode": 4,
+          "local_position_min": [
+            -2.060009479522705,
+            0.29999980330467224,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.9399904012680054,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -1.820000171661377,
+            0.5677520632743835,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -1.179999828338623,
+            2.0274810791015625,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 1212,
+          "triangles": 833,
+          "mode": 4,
+          "local_position_min": [
+            -2.060009479522705,
+            -3.427267074584961e-7,
+            -0.24000000953674316
+          ],
+          "local_position_max": [
+            -0.9399904012680054,
+            2.299999475479126,
+            0.1500074714422226
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -1.820000171661377,
+            0.5677520632743835,
+            -0.1344001144170761
+          ],
+          "local_position_max": [
+            -1.179999828338623,
+            2.0274810791015625,
+            -0.08440019190311432
+          ],
+          "material": 1
+        },
+        {
+          "vertices": 144,
+          "triangles": 80,
+          "mode": 4,
+          "local_position_min": [
+            -1.9200000762939453,
+            0.453000009059906,
+            -0.15952573716640472
+          ],
+          "local_position_max": [
+            -1.0799999237060547,
+            2.1376383304595947,
+            0.040474262088537216
+          ],
+          "material": 2
+        },
+        {
+          "vertices": 569,
+          "triangles": 311,
+          "mode": 4,
+          "local_position_min": [
+            -1.8899999856948853,
+            0.4972824454307556,
+            -0.21440011262893677
+          ],
+          "local_position_max": [
+            -1.1100000143051147,
+            2.0979514122009277,
+            -0.10000018775463104
+          ],
+          "material": 0
+        },
+        {
+          "vertices": 28,
+          "triangles": 14,
+          "mode": 4,
+          "local_position_min": [
+            -1.820000171661377,
+            0.5677520632743835,
+            -0.18440011143684387
+          ],
+          "local_position_max": [
+            -1.179999828338623,
+            2.0274810791015625,
+            -0.13440018892288208
+          ],
+          "material": 1
+        }
+      ],
+      "nodes": [
+        {
+          "mesh": 0,
+          "name": "door_angled_small_01",
+          "translation": [
+            7,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 1,
+          "name": "door_centered_small_01",
+          "translation": [
+            15,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 2,
+          "name": "door_centered_large_01",
+          "translation": [
+            11,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 3,
+          "name": "door_angled_large_01",
+          "translation": [
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 4,
+          "name": "door_offset_small_01",
+          "translation": [
+            23,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 5,
+          "name": "door_offset_small_02",
+          "translation": [
+            23,
+            0,
+            -2
+          ]
+        },
+        {
+          "mesh": 6,
+          "name": "door_centered_small_02",
+          "translation": [
+            19,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 7,
+          "name": "door_window_small_01",
+          "translation": [
+            27,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 8,
+          "name": "door_window_small_05",
+          "translation": [
+            27,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 9,
+          "name": "door_window_small_09",
+          "translation": [
+            27,
+            12,
+            0
+          ]
+        },
+        {
+          "mesh": 10,
+          "name": "door_window_small_03",
+          "translation": [
+            27,
+            4,
+            -4
+          ]
+        },
+        {
+          "mesh": 11,
+          "name": "door_window_small_07",
+          "translation": [
+            27,
+            8,
+            -4
+          ]
+        },
+        {
+          "mesh": 12,
+          "name": "door_window_small_011",
+          "translation": [
+            27,
+            12,
+            -4
+          ]
+        },
+        {
+          "mesh": 13,
+          "name": "door_offset_small_04",
+          "translation": [
+            23,
+            0,
+            -6
+          ]
+        },
+        {
+          "mesh": 14,
+          "name": "door_offset_small_03",
+          "translation": [
+            23,
+            0,
+            -4
+          ]
+        },
+        {
+          "mesh": 15,
+          "name": "door_window_small_02",
+          "translation": [
+            27,
+            4,
+            -2
+          ]
+        },
+        {
+          "mesh": 16,
+          "name": "door_window_small_04",
+          "translation": [
+            27,
+            4,
+            -6
+          ]
+        },
+        {
+          "mesh": 17,
+          "name": "door_window_small_06",
+          "translation": [
+            27,
+            8,
+            -2
+          ]
+        },
+        {
+          "mesh": 18,
+          "name": "door_window_small_08",
+          "translation": [
+            27,
+            8,
+            -6
+          ]
+        },
+        {
+          "mesh": 19,
+          "name": "door_window_small_010",
+          "translation": [
+            27,
+            12,
+            -2
+          ]
+        },
+        {
+          "mesh": 20,
+          "name": "door_window_small_012",
+          "translation": [
+            27,
+            12,
+            -6
+          ]
+        },
+        {
+          "mesh": 21,
+          "name": "cornice_end_02",
+          "translation": [
+            -23.900001525878906,
+            3.4000000953674316,
+            0
+          ]
+        },
+        {
+          "mesh": 22,
+          "name": "cornice_end_01",
+          "translation": [
+            -24.099998474121094,
+            3.4000000953674316,
+            0
+          ]
+        },
+        {
+          "mesh": 23,
+          "name": "cornice_standard_standard_01",
+          "translation": [
+            0,
+            3.4000000953674316,
+            0
+          ]
+        },
+        {
+          "mesh": 24,
+          "name": "cornice_standard_angled_large_01",
+          "translation": [
+            -8,
+            3.4000000953674316,
+            0
+          ]
+        },
+        {
+          "mesh": 25,
+          "name": "cornice_standard_angled_small_01",
+          "translation": [
+            -15,
+            3.4000000953674316,
+            0
+          ]
+        },
+        {
+          "mesh": 26,
+          "name": "cornice_standard_corner_large_01",
+          "translation": [
+            -4,
+            3.4000000953674316,
+            0
+          ]
+        },
+        {
+          "mesh": 27,
+          "name": "cornice_standard_corner_large_02",
+          "translation": [
+            -4,
+            3.4000000953674316,
+            -1
+          ]
+        },
+        {
+          "mesh": 28,
+          "name": "cornice_standard_corner_small_01",
+          "translation": [
+            -12,
+            3.4000000953674316,
+            0
+          ]
+        },
+        {
+          "mesh": 29,
+          "name": "cornice_standard_corner_small_02",
+          "translation": [
+            -12,
+            3.4000000953674316,
+            -2
+          ]
+        },
+        {
+          "mesh": 30,
+          "name": "cornice_pier_angled_01",
+          "translation": [
+            -18,
+            3.3999996185302734,
+            0
+          ]
+        },
+        {
+          "mesh": 31,
+          "name": "cornice_pier_corner_01",
+          "translation": [
+            -20,
+            3.3999996185302734,
+            0
+          ]
+        },
+        {
+          "mesh": 32,
+          "name": "cornice_pier_standard_01",
+          "translation": [
+            -22,
+            3.3999996185302734,
+            0
+          ]
+        },
+        {
+          "mesh": 33,
+          "name": "cornice_pier_corner_02",
+          "translation": [
+            -20,
+            3.3999996185302734,
+            -2
+          ]
+        },
+        {
+          "mesh": 34,
+          "name": "crown_standard_angled_large_01",
+          "translation": [
+            -8,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 35,
+          "name": "crown_standard_standard_01",
+          "translation": [
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 36,
+          "name": "crown_standard_angled_small_01",
+          "translation": [
+            -15,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 37,
+          "name": "crown_end_02",
+          "translation": [
+            -23.900001525878906,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 38,
+          "name": "crown_end_01",
+          "translation": [
+            -24.099998474121094,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 39,
+          "name": "crown_standard_corner_large_01",
+          "translation": [
+            -4,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 40,
+          "name": "crown_standard_corner_large_02",
+          "translation": [
+            -4,
+            4,
+            -1
+          ]
+        },
+        {
+          "mesh": 41,
+          "name": "crown_standard_corner_small_01",
+          "translation": [
+            -12,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 42,
+          "name": "crown_standard_corner_small_02",
+          "translation": [
+            -12,
+            4,
+            -2
+          ]
+        },
+        {
+          "mesh": 43,
+          "name": "crown_pier_pedestal_01",
+          "translation": [
+            -22,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 44,
+          "name": "crown_pier_corner_01",
+          "translation": [
+            -20,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 45,
+          "name": "crown_pier_angled_01",
+          "translation": [
+            -18,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 46,
+          "name": "crown_pier_corner_02",
+          "translation": [
+            -20,
+            4,
+            -2
+          ]
+        },
+        {
+          "mesh": 47,
+          "name": "dado_end_02",
+          "translation": [
+            -23.900001525878906,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 48,
+          "name": "dado_end_01",
+          "translation": [
+            -24.099998474121094,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 49,
+          "name": "dado_door_centered_large_01",
+          "translation": [
+            11,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 50,
+          "name": "dado_door_centered_small_01",
+          "translation": [
+            15,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 51,
+          "name": "dado_door_angled_large_01",
+          "translation": [
+            4,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 52,
+          "name": "dado_door_angled_small_01",
+          "translation": [
+            7,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 53,
+          "name": "dado_door_centered_small_02",
+          "translation": [
+            19,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 54,
+          "name": "dado_door_offset_small_01",
+          "translation": [
+            23,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 55,
+          "name": "dado_door_offset_small_02",
+          "translation": [
+            23,
+            -1,
+            -2
+          ]
+        },
+        {
+          "mesh": 56,
+          "name": "dado_door_window_small_01",
+          "translation": [
+            27,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 57,
+          "name": "dado_standard_standard_01",
+          "translation": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 58,
+          "name": "dado_standard_angled_large_01",
+          "translation": [
+            -8,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 59,
+          "name": "dado_standard_angled_small_01",
+          "translation": [
+            -15,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 60,
+          "name": "dado_standard_corner_large_01",
+          "translation": [
+            -4,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 61,
+          "name": "dado_standard_corner_large_02",
+          "translation": [
+            -4,
+            -1,
+            -1
+          ]
+        },
+        {
+          "mesh": 62,
+          "name": "dado_standard_corner_small_01",
+          "translation": [
+            -12,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 63,
+          "name": "dado_standard_corner_small_02",
+          "translation": [
+            -12,
+            -1,
+            -2
+          ]
+        },
+        {
+          "mesh": 64,
+          "name": "dado_pier_pedestal_01",
+          "translation": [
+            -22,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 65,
+          "name": "dado_pier_angled_01",
+          "translation": [
+            -18,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 66,
+          "name": "dado_pier_corner_01",
+          "translation": [
+            -20,
+            -1,
+            0
+          ]
+        },
+        {
+          "mesh": 67,
+          "name": "dado_pier_corner_02",
+          "translation": [
+            -20,
+            -1,
+            -2
+          ]
+        },
+        {
+          "mesh": 68,
+          "name": "wall_door_centered_large_01",
+          "translation": [
+            11,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 69,
+          "name": "wall_door_angled_large_01",
+          "translation": [
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 70,
+          "name": "wall_door_angled_small_01",
+          "translation": [
+            7,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 71,
+          "name": "wall_window_angled_large_01",
+          "translation": [
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 72,
+          "name": "wall_window_angled_small_01",
+          "translation": [
+            7,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 73,
+          "name": "wall_window_centered_large_01",
+          "translation": [
+            11,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 74,
+          "name": "wall_window_centered_large_02",
+          "translation": [
+            11,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 75,
+          "name": "wall_window_angled_small_02",
+          "translation": [
+            7,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 76,
+          "name": "wall_window_angled_large_02",
+          "translation": [
+            4,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 77,
+          "name": "wall_window_centered_large_03",
+          "translation": [
+            11,
+            12,
+            0
+          ]
+        },
+        {
+          "mesh": 78,
+          "name": "wall_window_centered_double_03",
+          "translation": [
+            19,
+            12,
+            0
+          ]
+        },
+        {
+          "mesh": 79,
+          "name": "wall_window_centered_double_02",
+          "translation": [
+            19,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 80,
+          "name": "wall_window_centered_double_01",
+          "translation": [
+            19,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 81,
+          "name": "wall_door_centered_small_01",
+          "translation": [
+            15,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 82,
+          "name": "wall_door_centered_small_02",
+          "translation": [
+            19,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 83,
+          "name": "wall_window_centered_small_02",
+          "translation": [
+            15,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 84,
+          "name": "wall_window_centered_small_03",
+          "translation": [
+            15,
+            12,
+            0
+          ]
+        },
+        {
+          "mesh": 85,
+          "name": "wall_window_centered_small_01",
+          "translation": [
+            15,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 86,
+          "name": "wall_window_offset_small_05",
+          "translation": [
+            23,
+            12,
+            0
+          ]
+        },
+        {
+          "mesh": 87,
+          "name": "wall_window_offset_small_03",
+          "translation": [
+            23,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 88,
+          "name": "wall_window_offset_small_01",
+          "translation": [
+            23,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 89,
+          "name": "wall_window_offset_small_06",
+          "translation": [
+            23,
+            12,
+            -2
+          ]
+        },
+        {
+          "mesh": 90,
+          "name": "wall_window_offset_small_04",
+          "translation": [
+            23,
+            8,
+            -2
+          ]
+        },
+        {
+          "mesh": 91,
+          "name": "wall_window_offset_small_02",
+          "translation": [
+            23,
+            4,
+            -2
+          ]
+        },
+        {
+          "mesh": 92,
+          "name": "wall_door_offset_small_01",
+          "translation": [
+            23,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 93,
+          "name": "wall_door_offset_small_02",
+          "translation": [
+            23,
+            0,
+            -2
+          ]
+        },
+        {
+          "mesh": 94,
+          "name": "wall_door_window_small_010",
+          "translation": [
+            27,
+            12,
+            -2
+          ]
+        },
+        {
+          "mesh": 95,
+          "name": "wall_door_window_small_06",
+          "translation": [
+            27,
+            8,
+            -2
+          ]
+        },
+        {
+          "mesh": 96,
+          "name": "wall_door_window_small_02",
+          "translation": [
+            27,
+            4,
+            -2
+          ]
+        },
+        {
+          "mesh": 97,
+          "name": "wall_door_window_small_01",
+          "translation": [
+            27,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 98,
+          "name": "wall_door_window_small_05",
+          "translation": [
+            27,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 99,
+          "name": "wall_door_window_small_09",
+          "translation": [
+            27,
+            12,
+            0
+          ]
+        },
+        {
+          "mesh": 100,
+          "name": "wall_door_window_small_013",
+          "translation": [
+            27,
+            12,
+            -6
+          ]
+        },
+        {
+          "mesh": 101,
+          "name": "wall_door_window_small_08",
+          "translation": [
+            27,
+            8,
+            -6
+          ]
+        },
+        {
+          "mesh": 102,
+          "name": "wall_door_window_small_04",
+          "translation": [
+            27,
+            4,
+            -6
+          ]
+        },
+        {
+          "mesh": 103,
+          "name": "wall_door_window_small_012",
+          "translation": [
+            27,
+            12,
+            -4
+          ]
+        },
+        {
+          "mesh": 104,
+          "name": "wall_door_window_small_07",
+          "translation": [
+            27,
+            8,
+            -4
+          ]
+        },
+        {
+          "mesh": 105,
+          "name": "wall_door_window_small_03",
+          "translation": [
+            27,
+            4,
+            -4
+          ]
+        },
+        {
+          "mesh": 106,
+          "name": "wall_standard_standard_01"
+        },
+        {
+          "mesh": 107,
+          "name": "wall_standard_angled_large_01",
+          "translation": [
+            -8,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 108,
+          "name": "wall_standard_angled_small_01",
+          "translation": [
+            -15,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 109,
+          "name": "wall_standard_corner_large_01",
+          "translation": [
+            -4,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 110,
+          "name": "wall_standard_corner_large_02",
+          "translation": [
+            -4,
+            0,
+            -1
+          ]
+        },
+        {
+          "mesh": 111,
+          "name": "wall_standard_corner_small_01",
+          "translation": [
+            -12,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 112,
+          "name": "wall_standard_corner_small_02",
+          "translation": [
+            -12,
+            0,
+            -2
+          ]
+        },
+        {
+          "mesh": 113,
+          "name": "wall_door_offset_small_04",
+          "translation": [
+            23,
+            0,
+            -6
+          ]
+        },
+        {
+          "mesh": 114,
+          "name": "wall_door_offset_small_03",
+          "translation": [
+            23,
+            0,
+            -4
+          ]
+        },
+        {
+          "mesh": 115,
+          "name": "wall_pier_angled_01",
+          "translation": [
+            -18,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 116,
+          "name": "wall_pier_corner_01",
+          "translation": [
+            -20,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 117,
+          "name": "wall_pier_corner_02",
+          "translation": [
+            -20,
+            0,
+            -2
+          ]
+        },
+        {
+          "mesh": 118,
+          "name": "wall_pier_standard_01",
+          "translation": [
+            -22,
+            0,
+            0
+          ]
+        },
+        {
+          "mesh": 119,
+          "name": "base_end_02",
+          "translation": [
+            -23.900001525878906,
+            -2,
+            0
+          ]
+        },
+        {
+          "mesh": 120,
+          "name": "base_end_01",
+          "translation": [
+            -24.099998474121094,
+            -2,
+            0
+          ]
+        },
+        {
+          "mesh": 121,
+          "name": "base_standard_01",
+          "translation": [
+            0,
+            -2,
+            0
+          ]
+        },
+        {
+          "mesh": 122,
+          "name": "base_angled_large_01",
+          "translation": [
+            -8,
+            -2,
+            0
+          ]
+        },
+        {
+          "mesh": 123,
+          "name": "base_angled_small_01",
+          "translation": [
+            -15,
+            -2,
+            0
+          ]
+        },
+        {
+          "mesh": 124,
+          "name": "base_corner_large_02",
+          "translation": [
+            -4,
+            -2,
+            -1
+          ]
+        },
+        {
+          "mesh": 125,
+          "name": "base_corner_large_01",
+          "translation": [
+            -4,
+            -2,
+            0
+          ]
+        },
+        {
+          "mesh": 126,
+          "name": "base_corner_small_02",
+          "translation": [
+            -12,
+            -2,
+            -2
+          ]
+        },
+        {
+          "mesh": 127,
+          "name": "base_corner_small_01",
+          "translation": [
+            -12,
+            -2,
+            0
+          ]
+        },
+        {
+          "mesh": 128,
+          "name": "window_centered_large_02",
+          "translation": [
+            11,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 129,
+          "name": "window_angled_small_02",
+          "translation": [
+            7,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 130,
+          "name": "window_angled_large_02",
+          "translation": [
+            4,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 131,
+          "name": "window_centered_large_01",
+          "translation": [
+            11,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 132,
+          "name": "window_angled_small_01",
+          "translation": [
+            7,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 133,
+          "name": "window_angled_large_01",
+          "translation": [
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 134,
+          "name": "window_centered_large_03",
+          "translation": [
+            11,
+            12,
+            0
+          ]
+        },
+        {
+          "mesh": 135,
+          "name": "window_centered_double_02",
+          "translation": [
+            19,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 136,
+          "name": "window_centered_double_01",
+          "translation": [
+            19,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 137,
+          "name": "window_centered_double_03",
+          "translation": [
+            19,
+            12,
+            0
+          ]
+        },
+        {
+          "mesh": 138,
+          "name": "window_offset_small_03",
+          "translation": [
+            23,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 139,
+          "name": "window_offset_small_01",
+          "translation": [
+            23,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 140,
+          "name": "window_offset_small_05",
+          "translation": [
+            23,
+            12,
+            0
+          ]
+        },
+        {
+          "mesh": 141,
+          "name": "window_offset_small_04",
+          "translation": [
+            23,
+            8,
+            -2
+          ]
+        },
+        {
+          "mesh": 142,
+          "name": "window_offset_small_02",
+          "translation": [
+            23,
+            4,
+            -2
+          ]
+        },
+        {
+          "mesh": 143,
+          "name": "window_offset_small_06",
+          "translation": [
+            23,
+            12,
+            -2
+          ]
+        },
+        {
+          "mesh": 144,
+          "name": "window_centered_small_02",
+          "translation": [
+            15,
+            8,
+            0
+          ]
+        },
+        {
+          "mesh": 145,
+          "name": "window_centered_small_01",
+          "translation": [
+            15,
+            4,
+            0
+          ]
+        },
+        {
+          "mesh": 146,
+          "name": "window_centered_small_03",
+          "translation": [
+            15,
+            12,
+            0
+          ]
+        }
+      ],
+      "extensions_required": [],
+      "state": "source_audited_pending_visual_and_runtime_QA"
+    }
+  ],
+  "duplicate_component_groups": [],
+  "unique_component_hashes": 37,
+  "notes": "Triangle and vertex counts refer to mesh definitions, not instanced scene totals. Image dimensions are header-verified, not full pixel decoding. Local bounds are not world collision bounds. No LOD, collision, visual or runtime approval.",
+  "release_url": "https://github.com/erin6374/dragon-defense-assets/releases/tag/urban-models-source-v1",
+  "audit_run": 47629114580
+}
