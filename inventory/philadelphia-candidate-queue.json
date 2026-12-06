@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "state": "discovery_only_not_downloaded",
+  "rules": "Verify each source license and bytes before redistributing; no new acquisition triggered. Prefer generic unbranded models with realistic dimensions; inspect geometry, UVs, texture costs and Philadelphia fit. Do not substitute stylized vehicles for foreground realism.",
+  "candidates": [
+    {
+      "provider": "Poly Haven",
+      "id": "fire_hydrant",
+      "url": "https://polyhaven.com/a/fire_hydrant",
+      "license": "CC0-1.0",
+      "use": "street utility; compare hydrant profile to Philadelphia references",
+      "state": "candidate"
+    },
+    {
+      "provider": "Poly Haven",
+      "id": "concrete_road_barrier",
+      "url": "https://polyhaven.com/a/concrete_road_barrier",
+      "license": "CC0-1.0",
+      "use": "construction and road hazards",
+      "state": "candidate"
+    },
+    {
+      "provider": "Poly Haven",
+      "id": "concrete_road_barrier_02",
+      "url": "https://polyhaven.com/a/concrete_road_barrier_02",
+      "license": "CC0-1.0",
+      "use": "weathered barrier and debris",
+      "state": "candidate"
+    },
+    {
+      "provider": "Poly Haven",
+      "id": "modular_urban_apartments_facade",
+      "url": "https://polyhaven.com/a/modular_urban_apartments_facade",
+      "license": "CC0-1.0",
+      "use": "generic modern windows, doors and trim; not a substitute for surveyed rowhouses",
+      "state": "candidate"
+    },
+    {
+      "provider": "Poly Haven",
+      "id": "sparse_grass",
+      "url": "https://polyhaven.com/a/sparse_grass",
+      "license": "CC0-1.0",
+      "use": "roadside soil and vegetation",
+      "state": "candidate"
+    },
+    {
+      "provider": "Poly Haven",
+      "id": "leafy_grass",
+      "url": "https://polyhaven.com/a/leafy_grass",
+      "license": "CC0-1.0",
+      "use": "parks and planted areas",
+      "state": "candidate"
+    },
+    {
+      "provider": "OpenGameArt",
+      "id": "psx-style-cars",
+      "url": "https://opengameart.org/content/psx-style-cars",
+      "license": "CC0 listed in indexed source; direct page blocked",
+      "use": "sedan, police, taxi; distance LOD only until visually reviewed",
+      "state": "candidate"
+    },
+    {
+      "provider": "OpenGameArt",
+      "id": "free-low-poly-vehicles-pack",
+      "url": "https://opengameart.org/content/free-low-poly-vehicles-pack",
+      "license": "CC0 listed in indexed source; direct page blocked",
+      "use": "separate wheels; potential traffic and street explorer prototypes",
+      "state": "candidate"
+    },
+    {
+      "provider": "Mint",
+      "id": "realistic-cars",
+      "url": "https://mint.gg/free-3d-models/style/realistic/cars",
+      "license": "CC0 advertised by catalog; individual provenance not verified",
+      "use": "prioritize unbranded US-style sedan, SUV, pickup, van and bus; source-level review required",
+      "state": "candidate"
+    }
+  ],
+  "gaps": [
+    "Glazing material with appropriate transparency and reflectance",
+    "Accurate Philadelphia street lights, signs and hydrants",
+    "Realistic US police, fire, EMS and transit vehicles",
+    "Aircraft and helicopter models"
+  ]
+}
