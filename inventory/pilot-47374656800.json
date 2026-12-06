@@ -483,8 +483,36 @@
       "script_commit": "c4fb80bb4ef545e770cadb605561282830a9242a",
       "workflow_commit": "368287ad6c022ae56bdf97875954d563ff98e63d",
       "run_id": 47627184628,
-      "status": "queued_at_last_check",
-      "notes": "Rebuilt packages will have their own release checksums; existing locally prepared batch hashes remain valid only for earlier packages."
+      "status": "published_verified",
+      "notes": "Rebuilt packages will have their own release checksums; existing locally prepared batch hashes remain valid only for earlier packages.",
+      "release_url": "https://github.com/erin6374/dragon-defense-assets/releases/tag/materials-v1-rebuild",
+      "verified_at": "2026-12-06T08:19:12Z",
+      "job_id": 146011205631,
+      "batches": [
+        {
+          "tier": "mobile",
+          "bytes": 6488043,
+          "sha256": "7e2fe16ffd0c8ac5d5f06a09f9224cf125276403dc241779764af18599341f2c",
+          "textures": 102,
+          "asset_id": 840090989
+        },
+        {
+          "tier": "balanced",
+          "bytes": 27345092,
+          "sha256": "4c72a2dce6aacd0f4a3eec274dc8534263db09a030bf148215e786ddd338277f",
+          "textures": 102,
+          "asset_id": 840090985
+        },
+        {
+          "tier": "cinematic",
+          "bytes": 135212001,
+          "sha256": "3b2af72127d737edb299cffe2c0cf687dcf20635e7b82d45564732a5078e5cb4",
+          "textures": 135,
+          "asset_id": 840090987
+        }
+      ],
+      "manifest_sha256": "f65b2fabda6d90174eefda71e2aa6b873264b9b9ab83f51c1ab8e056503d9ca8",
+      "verification": "All 33 source archives checked; all three packages passed CRC, per-file SHA-256, decode and dimensions checks; eight uploaded release assets matched local SHA-256 and byte sizes. Runtime QA pending."
     }
   }
 }
