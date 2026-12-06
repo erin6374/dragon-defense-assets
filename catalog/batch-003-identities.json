@@ -1,0 +1,399 @@
+{
+  "batch": "003",
+  "credit": "Powered by Poly Haven",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "api_terms": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+  "binary_transfer_bytes": 30678699,
+  "records": [
+    {
+      "archive_entries": 6,
+      "asset_file_entries": 4,
+      "license_entries": [],
+      "zip_crc": "passed",
+      "uncompressed_bytes": 2930400,
+      "provider": "polyhaven",
+      "id": "concrete_road_barrier_02-1k-gltf",
+      "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+      "metadata_url": "https://api.polyhaven.com/v2/files/concrete_road_barrier_02",
+      "claimed_license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "api_terms": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+      "credit": "Powered by Poly Haven",
+      "main": "concrete_road_barrier_02_1k.gltf",
+      "expected_bytes": 2928100,
+      "review": "pending",
+      "state": "downloaded",
+      "file": "concrete_road_barrier_02-1k-gltf.zip",
+      "bytes": 2844359,
+      "sha256": "6c843fe2e8fe5a53e6ab5a234e4f2f5267f1fa6fe7afd9abc4471d3ac1b3174e",
+      "component_files": [
+        {
+          "path": "concrete_road_barrier_02_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/concrete_road_barrier_02/concrete_road_barrier_02_1k.gltf",
+          "size": 2910,
+          "md5": "4e6ba4903224a56a2dc3ce4126529c1e",
+          "sha256": "52d13b5105ce861db5dd1413a1a924ad5594dee5a8eb37dbe1a9df441fcd7caf"
+        },
+        {
+          "path": "concrete_road_barrier_02.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/concrete_road_barrier_02/concrete_road_barrier_02.bin",
+          "size": 542900,
+          "md5": "205f6effdf30936bd1db4ea7d56e179c",
+          "sha256": "254ee05467733e224e127dc76e019e5b5211c0da4248fa3fc75117ec005d7c90"
+        },
+        {
+          "path": "textures/concrete_road_barrier_02_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/concrete_road_barrier_02/concrete_road_barrier_02_arm_1k.jpg",
+          "size": 717138,
+          "md5": "1da1c5b70aacf06c2aef3f7fe72d3bda",
+          "sha256": "6fb282f242ce86a3e44663678c2e0366c37de8244b08acc003d99771cb780e53"
+        },
+        {
+          "path": "textures/concrete_road_barrier_02_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/concrete_road_barrier_02/concrete_road_barrier_02_nor_gl_1k.jpg",
+          "size": 923479,
+          "md5": "473dc2f984640804503c500ccf677ae4",
+          "sha256": "42ec702843df209f0aef1d247c76dfb91385f0bf3b226b752d22a4c0e3780a31"
+        },
+        {
+          "path": "textures/concrete_road_barrier_02_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/concrete_road_barrier_02/concrete_road_barrier_02_diff_1k.jpg",
+          "size": 741673,
+          "md5": "f2f6eea94258691bc344441b9e6a15fc",
+          "sha256": "9329260ebfc8632a5d47d9b344ab6f916e26604e73ebd2c495fee544df4bdefa"
+        }
+      ]
+    },
+    {
+      "archive_entries": 6,
+      "asset_file_entries": 4,
+      "license_entries": [],
+      "zip_crc": "passed",
+      "uncompressed_bytes": 3753031,
+      "provider": "polyhaven",
+      "id": "concrete_road_barrier-1k-gltf",
+      "source": "https://polyhaven.com/a/concrete_road_barrier",
+      "metadata_url": "https://api.polyhaven.com/v2/files/concrete_road_barrier",
+      "claimed_license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "api_terms": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+      "credit": "Powered by Poly Haven",
+      "main": "concrete_road_barrier_1k.gltf",
+      "expected_bytes": 3750787,
+      "review": "pending",
+      "state": "downloaded",
+      "file": "concrete_road_barrier-1k-gltf.zip",
+      "bytes": 3558125,
+      "sha256": "62925ca04d2d49d672c60616627e6a747bfb3bfd065795d0a28fefcaa6def9b1",
+      "component_files": [
+        {
+          "path": "concrete_road_barrier_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/concrete_road_barrier/concrete_road_barrier_1k.gltf",
+          "size": 2868,
+          "md5": "6d6feaf068f434e8dc163a1a9d983f4a",
+          "sha256": "c371e87d303fff3f0c9fbe88520f7837514364e5c66aac3244e115ffa673d061"
+        },
+        {
+          "path": "textures/concrete_road_barrier_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/concrete_road_barrier/concrete_road_barrier_nor_gl_1k.jpg",
+          "size": 961760,
+          "md5": "5cc77a0a52de7f3e6c7405b5bfedfc6f",
+          "sha256": "c1072f51ff5c3d7158f0fbb0aa26e82b816b745b9f03639c4816832af2b37c52"
+        },
+        {
+          "path": "textures/concrete_road_barrier_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/concrete_road_barrier/concrete_road_barrier_arm_1k.jpg",
+          "size": 619502,
+          "md5": "a289412cc7fe2c265f0975b31d8edda1",
+          "sha256": "b940847648012f2db8c24b16e07ad1e39b3bd33ea493203364deca209606e4b4"
+        },
+        {
+          "path": "textures/concrete_road_barrier_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/concrete_road_barrier/concrete_road_barrier_diff_1k.jpg",
+          "size": 792641,
+          "md5": "0fc11541996e1ddbdb1875dff35bc1c9",
+          "sha256": "88b2d79829ffec7b11ac4d9c8554328f30b665d2c17f634197fde4f1ca8696fe"
+        },
+        {
+          "path": "concrete_road_barrier.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/concrete_road_barrier/concrete_road_barrier.bin",
+          "size": 1374016,
+          "md5": "f256cb4d2bd9e5623b062502605dfcf2",
+          "sha256": "64a4f9bc6e4af64d714a252c3c13428c430a60569deba3d52ca6b7dd3aa70d8c"
+        }
+      ]
+    },
+    {
+      "archive_entries": 9,
+      "asset_file_entries": 7,
+      "license_entries": [],
+      "zip_crc": "passed",
+      "uncompressed_bytes": 5524564,
+      "provider": "polyhaven",
+      "id": "fire_hydrant-1k-gltf",
+      "source": "https://polyhaven.com/a/fire_hydrant",
+      "metadata_url": "https://api.polyhaven.com/v2/files/fire_hydrant",
+      "claimed_license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "api_terms": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+      "credit": "Powered by Poly Haven",
+      "main": "fire_hydrant_1k.gltf",
+      "expected_bytes": 5521480,
+      "review": "pending",
+      "state": "downloaded",
+      "file": "fire_hydrant-1k-gltf.zip",
+      "bytes": 4946562,
+      "sha256": "068b3d7d0c2caa4f19f5439bb7a7e1c60869922d72b282d1009577e3d911ed94",
+      "component_files": [
+        {
+          "path": "fire_hydrant_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fire_hydrant/fire_hydrant_1k.gltf",
+          "size": 20926,
+          "md5": "85c3205fe0cdb2b23390ee1205d035c3",
+          "sha256": "aaca81b2904e6e5f1fb10a854c7b9a921232624387d1f8757b5c6bdaedcd9eb0"
+        },
+        {
+          "path": "fire_hydrant.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fire_hydrant/fire_hydrant.bin",
+          "size": 1928772,
+          "md5": "636cd237cd1c9a793e3fc3edbf7f6a15",
+          "sha256": "a3c7ed023bc4aff190902764326e7f83ae1a108f6bac2a1b637c38a8e03eb516"
+        },
+        {
+          "path": "textures/fire_hydrant_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_nor_gl_1k.jpg",
+          "size": 490552,
+          "md5": "62f1bb906fddb58f26bf8b2513b972bc",
+          "sha256": "f6786775276c7b48f0582fdd7c43984b63b15b7a8e0ea0e2f2af8cdab98c06d7"
+        },
+        {
+          "path": "textures/fire_hydrant_aged_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_aged_diff_1k.jpg",
+          "size": 629331,
+          "md5": "7a01bfe1ec2235c3ae280544b258d16c",
+          "sha256": "3198cabcaf5107e59109bd07dfe8e4c87b3f0533173d10fafdaf86f8024a291e"
+        },
+        {
+          "path": "textures/fire_hydrant_aged_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_aged_arm_1k.jpg",
+          "size": 665642,
+          "md5": "4d593fa44c621a98079ed7c6261af8be",
+          "sha256": "9c46b014735a4e8df5a80e4c030ddb321c9aeaa715ad4ea3eb60e6f0909c9d0a"
+        },
+        {
+          "path": "textures/fire_hydrant_aged_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_aged_nor_gl_1k.jpg",
+          "size": 543768,
+          "md5": "59aa175275e7e15709c586e144b4474c",
+          "sha256": "6fadc78fd5d696bf594ff021aaf93a0c6aced761830f9aa6971c51b17c869c35"
+        },
+        {
+          "path": "textures/fire_hydrant_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_diff_1k.jpg",
+          "size": 570746,
+          "md5": "ecd42c8726c77692c8ff2d5a236896b2",
+          "sha256": "a3d0b8b6fcd8a39c8d5067f8ef95e3290053131887398f89baf57c1f8d24ab45"
+        },
+        {
+          "path": "textures/fire_hydrant_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_arm_1k.jpg",
+          "size": 671743,
+          "md5": "22a64a6b558956476a5e1140a510704f",
+          "sha256": "d15bf8fc6389ae48a1060a38057c2093469e62f585c8033d300b80af81d40f9d"
+        }
+      ]
+    },
+    {
+      "archive_entries": 6,
+      "asset_file_entries": 4,
+      "license_entries": [],
+      "zip_crc": "passed",
+      "uncompressed_bytes": 1991862,
+      "provider": "polyhaven",
+      "id": "painted_wooden_bench-1k-gltf",
+      "source": "https://polyhaven.com/a/painted_wooden_bench",
+      "metadata_url": "https://api.polyhaven.com/v2/files/painted_wooden_bench",
+      "claimed_license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "api_terms": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+      "credit": "Powered by Poly Haven",
+      "main": "painted_wooden_bench_1k.gltf",
+      "expected_bytes": 1989639,
+      "review": "pending",
+      "state": "downloaded",
+      "file": "painted_wooden_bench-1k-gltf.zip",
+      "bytes": 1970412,
+      "sha256": "35393bc5455471678b4ca2e21e03cb0a720524188d62b6d4da1ad27536d191d1",
+      "component_files": [
+        {
+          "path": "painted_wooden_bench_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_bench/painted_wooden_bench_1k.gltf",
+          "size": 2835,
+          "md5": "784a49250144aa5299a93c1f3b6968d7",
+          "sha256": "2289ab82f3fe3045bf18f7b9541743d2c65b9f071cb34bbe424d2bc998f3e507"
+        },
+        {
+          "path": "textures/painted_wooden_bench_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_diff_1k.jpg",
+          "size": 545216,
+          "md5": "60c7d0f34f52b1003345d318e35f468d",
+          "sha256": "9bc533313091ee71eaca5fa6334b71d27935d9d75311f64df6a53c28a67c435c"
+        },
+        {
+          "path": "textures/painted_wooden_bench_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_nor_gl_1k.jpg",
+          "size": 830104,
+          "md5": "08b74bebcff262c14beae35a4f7b3405",
+          "sha256": "a0f53740d77fc61aac01de0b7e1ae6109445d1756839f739ae31fdf10c9911f2"
+        },
+        {
+          "path": "textures/painted_wooden_bench_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_arm_1k.jpg",
+          "size": 586040,
+          "md5": "754ecc7f47b1e5d032e45e22334954f1",
+          "sha256": "878785565eeff706b8f1e4db7e3d794a544e9cf0e56cee424d9a271ab4ead47e"
+        },
+        {
+          "path": "painted_wooden_bench.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_bench/painted_wooden_bench.bin",
+          "size": 25444,
+          "md5": "ed331b50f955852f007313c1a75c2e2d",
+          "sha256": "5799bcb20924105cccd6424de8cdb8e67eb57fddc19c395befeac634a7b2e013"
+        }
+      ]
+    },
+    {
+      "archive_entries": 15,
+      "asset_file_entries": 13,
+      "license_entries": [],
+      "zip_crc": "passed",
+      "uncompressed_bytes": 16494776,
+      "provider": "polyhaven",
+      "id": "modular_urban_apartments_facade-1k-gltf",
+      "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+      "metadata_url": "https://api.polyhaven.com/v2/files/modular_urban_apartments_facade",
+      "claimed_license": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "api_terms": "https://github.com/Poly-Haven/Public-API/blob/master/ToS.md",
+      "credit": "Powered by Poly Haven",
+      "main": "modular_urban_apartments_facade_1k.gltf",
+      "expected_bytes": 16488693,
+      "review": "pending",
+      "state": "downloaded",
+      "file": "modular_urban_apartments_facade-1k-gltf.zip",
+      "bytes": 10776409,
+      "sha256": "32a3ea5ba772521a032ad2f9844fbdba3552fb02d4d85ccfacc9b7a940ca174e",
+      "component_files": [
+        {
+          "path": "modular_urban_apartments_facade_1k.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_1k.gltf",
+          "size": 270799,
+          "md5": "81f4252c7816d0e93149c1ca814134ff",
+          "sha256": "1a5a17dffd27fb9e1236dea7e51c4e0393a9d88ed0885a0621e67a37f80b27eb"
+        },
+        {
+          "path": "textures/modular_urban_apartments_facade_plaster_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_arm_1k.jpg",
+          "size": 533411,
+          "md5": "4c5089bcf37a8dffce54b08dbbd18277",
+          "sha256": "71c2ab6cfe97411f0111e99658b88cd22946abc96a3ed67051e06dab8dde5cb8"
+        },
+        {
+          "path": "textures/modular_urban_apartments_facade_plaster_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_nor_gl_1k.jpg",
+          "size": 1003277,
+          "md5": "17cd57b1af85612484e1d5c04f3ae98c",
+          "sha256": "79cebca9b98dcb62efc5474a2d236c98a34b7260b58a65db24e501acf60de66c"
+        },
+        {
+          "path": "textures/modular_urban_apartments_facade_objects_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_nor_gl_1k.jpg",
+          "size": 544638,
+          "md5": "e946b86448a627db9d7672a6d2cd3430",
+          "sha256": "e5bac0355cbacb09d4400398f7e5f159624fb0519d5c007b639da75e59137030"
+        },
+        {
+          "path": "textures/modular_urban_apartments_facade_objects_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_diff_1k.jpg",
+          "size": 576336,
+          "md5": "f37a2e4d64b5d31e35c95b96f1346472",
+          "sha256": "038083f96e63d92e6a30685f1a7f5b5b01a6448118dfecd6ed364d31088db7df"
+        },
+        {
+          "path": "textures/modular_urban_apartments_facade_trim_01_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_diff_1k.jpg",
+          "size": 553769,
+          "md5": "065bcc1f7e4e9bb0cd79573f7cd6b5f3",
+          "sha256": "62510c9e167363da1ff101b03d0c7705c74cb0e20bb02fc7bc0596f9da26ac8c"
+        },
+        {
+          "path": "textures/modular_urban_apartments_facade_trim_01_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_arm_1k.jpg",
+          "size": 651756,
+          "md5": "4275d3cc004e0475c2ab0b8fcdac88d6",
+          "sha256": "b3fe0aa9389d827afa4a29e15842209a6d8dadb86eca9a0b462c2c9fe4f58987"
+        },
+        {
+          "path": "textures/modular_urban_apartments_facade_trim_02_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_nor_gl_1k.jpg",
+          "size": 820776,
+          "md5": "613735836878414de4b3b1a8d07d53b9",
+          "sha256": "8a87d143725ec32951061b55935ffcef426755b0d11236d93e8b18cf94612498"
+        },
+        {
+          "path": "textures/modular_urban_apartments_facade_trim_01_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_nor_gl_1k.jpg",
+          "size": 850037,
+          "md5": "a9b1ec2e41fa1b3e2c857109ced93963",
+          "sha256": "65cf274a67914590329b67eb6d926377d5aa45fa326afb91caa8781a30c99160"
+        },
+        {
+          "path": "textures/modular_urban_apartments_facade_objects_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_arm_1k.jpg",
+          "size": 790231,
+          "md5": "0e4c15b0cea8d5ffec1fef80f3398736",
+          "sha256": "16c23388d22461b5fc8f2a879e5549bc1591d99e0da4f0c057fe2a49c458da38"
+        },
+        {
+          "path": "textures/modular_urban_apartments_facade_trim_02_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_diff_1k.jpg",
+          "size": 499399,
+          "md5": "6541ee4a6a9877338a54e70834ee620e",
+          "sha256": "10097392fa107eb3723fff229f1f9522dedd2f91e4bdc3eaac884325d42ddf8e"
+        },
+        {
+          "path": "modular_urban_apartments_facade.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_urban_apartments_facade/modular_urban_apartments_facade.bin",
+          "size": 8168772,
+          "md5": "e54b1de59041da0f44db64efb8bda8f6",
+          "sha256": "f041e71b6bd31864f20dd64d3a82519454a603c300686161e0349ff44f838bf2"
+        },
+        {
+          "path": "textures/modular_urban_apartments_facade_trim_02_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_arm_1k.jpg",
+          "size": 706292,
+          "md5": "b99d29cde37713e4cc19d65c7a13cf63",
+          "sha256": "45a49a17b19b7d579237ec343b56ebee79ce1b06cb9d1179af8609d64ee1c27f"
+        },
+        {
+          "path": "textures/modular_urban_apartments_facade_plaster_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_diff_1k.jpg",
+          "size": 519200,
+          "md5": "04dc48f9569357117f07dcd811dffe99",
+          "sha256": "aac6cb79d9a3f73ad360077a439e1b81b1e919d6ace658a27225b20858bcad3c"
+        }
+      ]
+    }
+  ],
+  "downloaded": 5,
+  "game_ready": 0,
+  "provenance": {
+    "run_id": 47627539838,
+    "commit": "a303f5a5d8409332afdd0dabe8671171af6660bf",
+    "artifact_id": 15977844513,
+    "artifact_bytes": 24116146,
+    "artifact_sha256": "577bbea476e9c85504de6655c28f756c093b7b9511d9bb28851d93e258896c69",
+    "evidence": "Actual successful acquisition job inventory; independent byte audit pending"
+  }
+}
