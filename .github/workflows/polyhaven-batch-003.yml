@@ -1,0 +1,89 @@
+name: Acquire reviewed Poly Haven urban models batch 003
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/polyhaven-batch-003.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: asset-intake
+  cancel-in-progress: false
+jobs:
+  intake:
+    if: github.repository == 'erin6374/dragon-defense-assets' && github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate existing bounded provider adapter
+        run: python3 tools/test_polyhaven.py -v
+      - name: Enforce daily and overlapping run limits
+        id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import os, datetime, sys
+          from zoneinfo import ZoneInfo
+          sys.path.insert(0,'tools')
+          from batch_guard import get
+          et=ZoneInfo('America/New_York')
+          today=datetime.datetime.now(et).date()
+          assert today>=datetime.date(2026,12,6)
+          assert os.environ['GITHUB_RUN_ATTEMPT']=='1'
+          current=int(os.environ['GITHUB_RUN_ID'])
+          for path in ('/actions/workflows/acquire.yml/runs?per_page=100','/actions/workflows/polyhaven-batch-003.yml/runs?per_page=100'):
+              for run in get(path):
+                  if int(run['id'])==current: continue
+                  assert run['status']=='completed','Another acquisition active'
+                  day=datetime.datetime.fromisoformat(run['created_at'].replace('Z','+00:00')).astimezone(et).date()
+                  assert day<today,'A daily acquisition attempt already exists'
+                  if 'polyhaven-batch-003' in path: raise ValueError('Batch 003 already attempted; do not duplicate')
+          retained=sum(int(a['size_in_bytes']) for a in get('/actions/artifacts?per_page=100') if not a['expired'])
+          assert retained+70*1024**2<=450*1024**2,'Artifact storage ceiling'
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:f.write('allowed=true\n')
+          print('One bounded batch permitted; binary transfer cap 60 MiB, metadata at most 10 MiB')
+          PY
+      - name: Acquire and validate five reviewed model candidates
+        if: steps.guard.outputs.allowed == 'true'
+        run: |
+          mkdir -p asset-cache
+          python3 - <<'PY'
+          import sys,json
+          from pathlib import Path
+          from urllib.error import HTTPError
+          sys.path.insert(0,'tools')
+          from acquire import TransferBudget
+          from polyhaven import SLUGS,acquire_model,CREDIT
+          budget=TransferBudget(max_total=60*1024**2)
+          records=[]; hashes=set()
+          for slug in SLUGS:
+              try:
+                  r=acquire_model(slug,Path('asset-cache'),budget)
+                  if r['sha256'] in hashes:
+                      (Path('asset-cache')/r['file']).unlink()
+                      r['state']='duplicate_removed'
+                  hashes.add(r['sha256']); records.append(r)
+              except HTTPError as e:
+                  records.append({'id':slug,'state':'error','error':str(e)})
+                  if e.code in (401,403,429): break
+              except Exception as e:
+                  records.append({'id':slug,'state':'error','error':str(e)})
+                  break
+          inventory={'batch':'003','credit':CREDIT,'license':'CC0-1.0','license_url':'https://polyhaven.com/license','api_terms':'https://github.com/Poly-Haven/Public-API/blob/master/ToS.md','binary_transfer_bytes':budget.spent,'records':records,'downloaded':sum(r['state']=='downloaded' for r in records),'game_ready':0}
+          Path('asset-cache/inventory.json').write_text(json.dumps(inventory,indent=2)+'\n')
+          print(json.dumps(inventory,indent=2))
+          assert inventory['downloaded']==len(SLUGS),'Incomplete batch; review evidence, do not retry automatically'
+          PY
+      - name: Preserve verified candidate archives and inventory
+        if: always() && steps.guard.outputs.allowed == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: polyhaven-batch-003-${{ github.run_id }}
+          path: asset-cache/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
