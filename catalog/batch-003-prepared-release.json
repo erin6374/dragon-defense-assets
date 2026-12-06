@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "release_url": "https://github.com/erin6374/dragon-defense-assets/releases/tag/urban-models-prepared-v1",
+  "run_id": 47632987967,
+  "job_id": 146029574051,
+  "commit": "31578d71516917788fdb706a399210ff502f00ef",
+  "verified_at": "2026-12-06T09:25:24Z",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "source_release": "https://github.com/erin6374/dragon-defense-assets/releases/tag/urban-models-source-v1",
+  "assets": [
+    {
+      "name": "ATTRIBUTION.txt",
+      "url": "https://github.com/erin6374/dragon-defense-assets/releases/download/urban-models-prepared-v1/ATTRIBUTION.txt",
+      "bytes": 87,
+      "sha256": "38098976517232940c501fc20311b2b0cbd59d9b907e24e3fab43de0c287e7e5",
+      "state": "uploaded"
+    },
+    {
+      "name": "manifest.json",
+      "url": "https://github.com/erin6374/dragon-defense-assets/releases/download/urban-models-prepared-v1/manifest.json",
+      "bytes": 34366,
+      "sha256": "4931c2a2c628afc914f4cac6646f8a72680cc3ee95bff0155718262322ce939c",
+      "state": "uploaded"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "url": "https://github.com/erin6374/dragon-defense-assets/releases/download/urban-models-prepared-v1/SHA256SUMS.txt",
+      "bytes": 446,
+      "sha256": "8c28210ceb5b03194ec15fa3f244cad559f0a3beddfd708090e6ef59cd76eac9",
+      "state": "uploaded"
+    },
+    {
+      "name": "urban-models-balanced-v1.zip",
+      "url": "https://github.com/erin6374/dragon-defense-assets/releases/download/urban-models-prepared-v1/urban-models-balanced-v1.zip",
+      "bytes": 2569293,
+      "sha256": "b1d154e7bac342da96b19f6322f633dd816b9a73d14de942d9d972f42c24f9ea",
+      "state": "uploaded"
+    },
+    {
+      "name": "urban-models-cinematic-v1.zip",
+      "url": "https://github.com/erin6374/dragon-defense-assets/releases/download/urban-models-prepared-v1/urban-models-cinematic-v1.zip",
+      "bytes": 10355675,
+      "sha256": "fd3cac59f679d3b8c6173dfc8ac42739ed823a9ffcb69e3b13f3db37af18ebeb",
+      "state": "uploaded"
+    },
+    {
+      "name": "urban-models-mobile-v1.zip",
+      "url": "https://github.com/erin6374/dragon-defense-assets/releases/download/urban-models-prepared-v1/urban-models-mobile-v1.zip",
+      "bytes": 1244556,
+      "sha256": "c2824bbd48acbac9875c4a5f0f426610bdef775d457c65ae5300e0d82092fef4",
+      "state": "uploaded"
+    }
+  ],
+  "models": [
+    {
+      "id": "concrete_road_barrier",
+      "triangles": {
+        "mobile": 499,
+        "balanced": 2494,
+        "cinematic": 60928
+      },
+      "state": "offline_prepared_runtime_QA_pending"
+    },
+    {
+      "id": "concrete_road_barrier_02",
+      "triangles": {
+        "mobile": 498,
+        "balanced": 2500,
+        "cinematic": 23822
+      },
+      "state": "offline_prepared_runtime_QA_pending"
+    },
+    {
+      "id": "fire_hydrant",
+      "triangles": {
+        "mobile": 3930,
+        "balanced": 10410,
+        "cinematic": 86316
+      },
+      "state": "offline_prepared_runtime_QA_pending"
+    },
+    {
+      "id": "painted_wooden_bench",
+      "triangles": {
+        "mobile": 630,
+        "balanced": 630,
+        "cinematic": 630
+      },
+      "state": "offline_prepared_runtime_QA_pending"
+    },
+    {
+      "id": "modular_urban_apartments_facade",
+      "triangles": {
+        "mobile": 49519,
+        "balanced": 77441,
+        "cinematic": 270045
+      },
+      "state": "offline_prepared_runtime_QA_pending"
+    }
+  ],
+  "target_met": 11,
+  "target_missed": 4,
+  "notes": "Six uploaded release assets matched local hashes and sizes. No runtime approval."
+}
