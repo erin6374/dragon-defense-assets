@@ -30,7 +30,9 @@ def module_bounds(g,b):
     require(count>0 and sum(x>1e-8 for x in size)>=2,'empty or line-like module')
     return {'min':lo,'max':hi,'size':size,'center':[(l+h)/2 for l,h in zip(lo,hi)],'decoded_position_count':count,'planar':any(x<=1e-8 for x in size)}
 
-def main(src,out):
+def main(src,out,tier_selection='mobile,balanced'):
+    selected=tier_selection.split(',')
+    require(selected and len(set(selected))==len(selected) and all(t in ('mobile','balanced','cinematic') for t in selected),'invalid tier selection')
     src,out=map(Path,(src,out));out.mkdir(exist_ok=True)
     catalog=json.loads(Path('catalog/batch-003-prepared-release.json').read_text())
     audit=json.loads(Path('catalog/batch-003-geometry-audit.json').read_text())
@@ -38,7 +40,7 @@ def main(src,out):
     expected={n['name'] for n in original['nodes']}
     require(len(expected)==147,'unexpected authoritative node inventory')
     report=[]
-    for tier in ('mobile','balanced','cinematic'):
+    for tier in selected:
         filename=f'urban-models-{tier}-v1.zip';raw=(src/filename).read_bytes()
         rec=next(a for a in catalog['assets'] if a['name']==filename)
         require(sha(raw)==rec['sha256'] and len(raw)==rec['bytes'],'source release mismatch')
@@ -121,7 +123,7 @@ def main(src,out):
         require(sum(r['triangles'] for r in tier_rows)==v['metrics']['triangles'],'triangle conservation failure')
         require(len(tier_rows)==147,'incomplete separation')
         report.append({'tier':tier,'source_glb_sha256':sha(source),'components':tier_rows,'triangle_count':sum(r['triangles'] for r in tier_rows),'unique_textures':texture_paths,'category_counts':dict(Counter(r['category'] for r in tier_rows))})
-    manifest={'schema_version':1,'version':'facade-components-v1','license':'CC0-1.0','license_url':'https://polyhaven.com/license','attribution':'Models from Poly Haven. Powered by Poly Haven.','source':'https://polyhaven.com/a/modular_urban_apartments_facade','source_release':catalog['release_url'],'source_identity_count':1,'component_count':147,'variant_count':441,'tiers':report,'notes':'Separate modules retain source mesh coordinates and material references. Source gallery translations are not placement instructions. Shared textures per tier; keep directory structure. Offline geometry/texture hash and triangle conservation checks only; no visual or runtime approval. No architectural ownership or game placement changed.'}
+    manifest={'schema_version':1,'version':'facade-components-v1','license':'CC0-1.0','license_url':'https://polyhaven.com/license','attribution':'Models from Poly Haven. Powered by Poly Haven.','source':'https://polyhaven.com/a/modular_urban_apartments_facade','source_release':catalog['release_url'],'source_identity_count':1,'component_count':147,'variant_count':147*len(report),'tiers':report,'notes':'Separate modules retain source mesh coordinates and material references. Source gallery translations are not placement instructions. Shared textures per tier; keep directory structure. Offline geometry/texture hash and triangle conservation checks only; no visual or runtime approval. No architectural ownership or game placement changed.'}
     write_json(out/'manifest.json',manifest)
     (out/'ATTRIBUTION.txt').write_text(manifest['attribution']+'\n'+manifest['license_url']+'\n'+manifest['source']+'\n')
     for tier in report:
