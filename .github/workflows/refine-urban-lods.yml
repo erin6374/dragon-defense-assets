@@ -1,0 +1,44 @@
+name: Refine four urban LOD candidates
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/refine-urban-lods.yml']
+permissions:
+  contents: write
+concurrency:
+  group: urban-lod-refinement
+  cancel-in-progress: false
+jobs:
+  refine:
+    if: github.repository == 'erin6374/dragon-defense-assets' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --global --no-audit --no-fund @gltf-transform/cli@4.1.1
+      - run: |
+          mkdir source
+          gh release download urban-models-prepared-v1 --pattern 'urban-models-mobile-v1.zip' --pattern 'urban-models-balanced-v1.zip' --dir source
+          python3 scripts/refine_urban_lods.py source refined
+      - run: |
+          set -euo pipefail
+          cd refined
+          sha256sum *.glb manifest.json > SHA256SUMS.txt
+          gh release create urban-lod-experiments-v1 *.glb manifest.json SHA256SUMS.txt --draft --target "$GITHUB_SHA" --title 'Experimental urban LOD refinements' --notes 'CC0 Poly Haven derivatives. Experimental only; visual, bounds and runtime validation pending. Powered by Poly Haven.'
+          gh release view urban-lod-experiments-v1 --json assets > /tmp/assets.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          assets={a['name']:a for a in json.loads(Path('/tmp/assets.json').read_text())['assets']}
+          for line in Path('SHA256SUMS.txt').read_text().splitlines():
+              digest,name=line.split(maxsplit=1)
+              assert assets[name]['digest']=='sha256:'+digest and assets[name]['size']==Path(name).stat().st_size
+          PY
+          gh release edit urban-lod-experiments-v1 --draft=false
