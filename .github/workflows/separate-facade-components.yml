@@ -1,0 +1,47 @@
+name: Separate facade modules into reusable asset batches
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/separate-facade-components.yml']
+permissions:
+  contents: write
+concurrency:
+  group: separate-facade-components-v1
+  cancel-in-progress: false
+jobs:
+  separate:
+    if: github.repository == 'erin6374/dragon-defense-assets' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: facade-components-v1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recover verified standard tiers only
+        run: |
+          mkdir source
+          gh release download urban-models-prepared-v1 --pattern '*.zip' --dir source
+      - name: Separate modules, audit bounds and conserve triangle inventory
+        run: python3 scripts/separate_facade_components.py source separated
+      - name: Publish reusable component libraries
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then echo 'Existing release; no overwrite'; exit 1; fi
+          cd separated
+          sha256sum *.zip manifest.json ATTRIBUTION.txt > SHA256SUMS.txt
+          gh release create "$TAG" *.zip manifest.json ATTRIBUTION.txt SHA256SUMS.txt --draft --target "$GITHUB_SHA" --title 'Facade component library v1 — three quality tiers' --notes '147 named source modules separated into independently loadable glTF files with individual geometry buffers and shared textures. Preserve directory structure. Source gallery offsets are provenance only. Offline checked; visual suitability, runtime clearance and integration pending. CC0 Poly Haven.'
+          gh release view "$TAG" --json assets > /tmp/assets.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          assets={a['name']:a for a in json.loads(Path('/tmp/assets.json').read_text())['assets']}
+          for line in Path('SHA256SUMS.txt').read_text().splitlines():
+              h,n=line.split(maxsplit=1)
+              assert assets[n]['digest']=='sha256:'+h and assets[n]['size']==Path(n).stat().st_size and assets[n]['state']=='uploaded'
+          assert len(assets)==6
+          PY
+          gh release edit "$TAG" --draft=false
+          gh release view "$TAG" --json url,assets
