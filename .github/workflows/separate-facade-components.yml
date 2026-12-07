@@ -20,19 +20,30 @@ jobs:
       TAG: facade-components-v1
     steps:
       - uses: actions/checkout@v4
+      - name: Check for existing draft
+        id: existing
+        run: |
+          if gh release view "$TAG" --json isDraft > /tmp/existing.json; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
       - name: Recover verified standard tiers only
+        if: steps.existing.outputs.exists == 'false'
         run: |
           mkdir source
           gh release download urban-models-prepared-v1 --pattern '*.zip' --dir source
       - name: Separate modules, audit bounds and conserve triangle inventory
+        if: steps.existing.outputs.exists == 'false'
         run: python3 scripts/separate_facade_components.py source separated
       - name: Publish reusable component libraries
+        if: steps.existing.outputs.exists == 'false'
         run: |
           set -euo pipefail
           if gh release view "$TAG" >/dev/null 2>&1; then echo 'Existing release; no overwrite'; exit 1; fi
           cd separated
           sha256sum *.zip manifest.json ATTRIBUTION.txt > SHA256SUMS.txt
-          gh release create "$TAG" *.zip manifest.json ATTRIBUTION.txt SHA256SUMS.txt --draft --target "$GITHUB_SHA" --title 'Facade component library v1 — three quality tiers' --notes '147 named source modules separated into independently loadable glTF files with individual geometry buffers and shared textures. Preserve directory structure. Source gallery offsets are provenance only. Offline checked; visual suitability, runtime clearance and integration pending. CC0 Poly Haven.'
+          gh release create "$TAG" *.zip manifest.json ATTRIBUTION.txt SHA256SUMS.txt --draft --target "$GITHUB_SHA" --title 'Facade component library v1 — Mobile and Balanced tiers' --notes '147 named source modules separated into independently loadable glTF files with individual geometry buffers and shared textures. Preserve directory structure. Source gallery offsets are provenance only. Offline checked; visual suitability, runtime clearance and integration pending. CC0 Poly Haven.'
           gh release view "$TAG" --json assets > /tmp/assets.json
           python3 - <<'PY'
           import json
@@ -41,7 +52,48 @@ jobs:
           for line in Path('SHA256SUMS.txt').read_text().splitlines():
               h,n=line.split(maxsplit=1)
               assert assets[n]['digest']=='sha256:'+h and assets[n]['size']==Path(n).stat().st_size and assets[n]['state']=='uploaded'
-          assert len(assets)==6
+          assert len(assets)==5
           PY
           gh release edit "$TAG" --draft=false
           gh release view "$TAG" --json url,assets
+      - name: Recover exact previously uploaded draft without rebuilding
+        if: steps.existing.outputs.exists == 'true'
+        run: |
+          set -euo pipefail
+          gh release view "$TAG" --json isDraft,assets > /tmp/draft.json
+          mkdir recovered
+          gh release download "$TAG" --dir recovered
+          python3 - <<'PY'
+          import hashlib,json,zipfile
+          from pathlib import Path
+          p=Path('recovered')
+          r=json.loads(Path('/tmp/draft.json').read_text())
+          expected={'facade-components-mobile-v1.zip':(15923953,'920082b57aa0a37c1924332e6e86fb466bcc97f6fdb8d2bd744fdc87949c3e01'),'facade-components-balanced-v1.zip':(30347127,'a6bb86aa33b3e82b20326815dcb574be8359d1a8d1486916d39d371eb6185329')}
+          names=set(expected)|{'manifest.json','ATTRIBUTION.txt','SHA256SUMS.txt'}
+          assets={a['name']:a for a in r['assets']}
+          assert set(assets)==names=={f.name for f in p.iterdir()}
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          for n,a in assets.items():
+              b=(p/n).read_bytes()
+              assert a['state']=='uploaded' and a['size']==len(b) and a['digest']=='sha256:'+sha(b)
+          checks=dict((n,h) for h,n in (line.split(maxsplit=1) for line in (p/'SHA256SUMS.txt').read_text().splitlines()))
+          assert set(checks)==names-{'SHA256SUMS.txt'}
+          for n,h in checks.items():assert sha((p/n).read_bytes())==h
+          for n,(size,h) in expected.items():
+              b=(p/n).read_bytes()
+              assert len(b)==size and sha(b)==h
+              with zipfile.ZipFile(p/n) as z:
+                  assert z.testzip() is None
+                  m=json.loads(z.read('manifest.json'))
+                  assert m['license']=='CC0-1.0' and len(m['tiers'])==1
+                  t=m['tiers'][0]
+                  assert len(t['components'])==147
+                  for c in t['components']:
+                      assert sha(z.read(c['gltf']))==c['gltf_sha256'] and sha(z.read(c['geometry']))==c['geometry_sha256']
+                  for f,v in t['unique_textures'].items():assert sha(z.read(t['tier']+'/textures/'+f))==v['sha256']
+          print('Verified exact recovered packages, 294 variants, all release hashes and archive members')
+          PY
+          if [ "$(jq -r .isDraft /tmp/draft.json)" = true ]; then
+            gh release edit "$TAG" --draft=false --title 'Facade component library v1 — Mobile and Balanced tiers'
+          fi
+          gh release view "$TAG" --json url,isDraft,assets
