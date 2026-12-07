@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "version": "2.6",
+  "report_date_et": "2026-12-06",
+  "director_baseline": {
+    "project_pct": 63,
+    "shared_asset_qa_pct": 55,
+    "current_project_pct": 66.22,
+    "current_shared_asset_qa_pct": 58,
+    "notes": "Director supplied updated baseline; not independently recalculated."
+  },
+  "scope": {
+    "unique_acquired_assets": 38,
+    "notes": "Counts source identities, not individual derivatives, texture files, proxy metadata or facade subcomponents. Missing categories have no assigned target counts; no whole-library coverage percentage can be calculated."
+  },
+  "stages": {
+    "acquired": "Verified provider download",
+    "preserved": "Durable release",
+    "optimized": "Published derivatives",
+    "offline_integrity_verified": "Separate technical subcheck; not additional weighted stage",
+    "fully_validated": "Textured visual, dimensional where applicable, compatibility and runtime acceptance evidence",
+    "integrated_confirmed": "Exact accepted game build evidence; unknown integration does not count",
+    "released": "Published derivative available from permanent release; not runtime approval"
+  },
+  "totals": {
+    "acquired": 38,
+    "preserved": 38,
+    "optimized": 38,
+    "offline_integrity_verified": 38,
+    "fully_validated": 0,
+    "integrated_confirmed": 0,
+    "material_derivatives": 339,
+    "standard_model_variants": 15,
+    "experimental_model_variants": 4,
+    "collision_proxy_candidates": 5,
+    "released": 38,
+    "architecture_source_named_modules": 147,
+    "architecture_released_variants": 294
+  },
+  "score": {
+    "method": "Five equally weighted lifecycle milestones per source identity in fixed 38-asset cohort. Missing category requirements excluded, so not a project-wide or coverage score.",
+    "previous_completed_stage_units": 114,
+    "current_completed_stage_units": 114,
+    "possible_stage_units": 190,
+    "previous_percent": 60,
+    "current_percent": 60,
+    "fully_validated_percent": 0,
+    "integrated_confirmed_percent": 0,
+    "notes": "Released is tracked independently; original five-stage score retained for comparability. A six-stage score would be 152/228 = 66.67%, but is not comparable to the previous 60%."
+  },
+  "categories": [
+    {
+      "category": "brick",
+      "assets": [
+        "Bricks097",
+        "Bricks113A",
+        "Bricks108A",
+        "Bricks106A"
+      ],
+      "acquired": 4,
+      "preserved": 4,
+      "optimized": 4,
+      "offline_integrity_verified": 4,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 4
+    },
+    {
+      "category": "concrete",
+      "assets": [
+        "Concrete049",
+        "Concrete048",
+        "Concrete034",
+        "Concrete047A"
+      ],
+      "acquired": 4,
+      "preserved": 4,
+      "optimized": 4,
+      "offline_integrity_verified": 4,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 4
+    },
+    {
+      "category": "road_surface",
+      "assets": [
+        "Asphalt033",
+        "Road012A"
+      ],
+      "acquired": 2,
+      "preserved": 2,
+      "optimized": 2,
+      "offline_integrity_verified": 2,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 2
+    },
+    {
+      "category": "pavement",
+      "assets": [
+        "PavingStones153",
+        "PavingStones152",
+        "PavingStones151"
+      ],
+      "acquired": 3,
+      "preserved": 3,
+      "optimized": 3,
+      "offline_integrity_verified": 3,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 3
+    },
+    {
+      "category": "roofing",
+      "assets": [
+        "RoofingTiles013A",
+        "RoofingTiles014A",
+        "RoofingTiles012A"
+      ],
+      "acquired": 3,
+      "preserved": 3,
+      "optimized": 3,
+      "offline_integrity_verified": 3,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 3
+    },
+    {
+      "category": "metal",
+      "assets": [
+        "Metal064",
+        "Metal063",
+        "CorrugatedSteel009"
+      ],
+      "acquired": 3,
+      "preserved": 3,
+      "optimized": 3,
+      "offline_integrity_verified": 3,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 3
+    },
+    {
+      "category": "wood",
+      "assets": [
+        "Wood099",
+        "Wood098",
+        "Wood097"
+      ],
+      "acquired": 3,
+      "preserved": 3,
+      "optimized": 3,
+      "offline_integrity_verified": 3,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 3
+    },
+    {
+      "category": "ground_and_gravel",
+      "assets": [
+        "Ground111",
+        "Ground107",
+        "Ground110",
+        "Ground108",
+        "Gravel043"
+      ],
+      "acquired": 5,
+      "preserved": 5,
+      "optimized": 5,
+      "offline_integrity_verified": 5,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 5
+    },
+    {
+      "category": "plaster",
+      "assets": [
+        "Plaster001",
+        "PaintedPlaster017",
+        "Plaster007"
+      ],
+      "acquired": 3,
+      "preserved": 3,
+      "optimized": 3,
+      "offline_integrity_verified": 3,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 3
+    },
+    {
+      "category": "tile",
+      "assets": [
+        "Tiles141",
+        "Tiles143",
+        "Tiles139"
+      ],
+      "acquired": 3,
+      "preserved": 3,
+      "optimized": 3,
+      "offline_integrity_verified": 3,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 3
+    },
+    {
+      "category": "street_furniture",
+      "assets": [
+        "fire_hydrant",
+        "painted_wooden_bench"
+      ],
+      "acquired": 2,
+      "preserved": 2,
+      "optimized": 2,
+      "offline_integrity_verified": 2,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 2
+    },
+    {
+      "category": "roadside_barriers",
+      "assets": [
+        "concrete_road_barrier",
+        "concrete_road_barrier_02"
+      ],
+      "acquired": 2,
+      "preserved": 2,
+      "optimized": 2,
+      "offline_integrity_verified": 2,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 2
+    },
+    {
+      "category": "architectural_components_collection",
+      "assets": [
+        "modular_urban_apartments_facade"
+      ],
+      "acquired": 1,
+      "preserved": 1,
+      "optimized": 1,
+      "offline_integrity_verified": 1,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 1
+    },
+    {
+      "category": "civilian_vehicles",
+      "assets": [],
+      "acquired": 0,
+      "preserved": 0,
+      "optimized": 0,
+      "offline_integrity_verified": 0,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 0
+    },
+    {
+      "category": "emergency_vehicles",
+      "assets": [],
+      "acquired": 0,
+      "preserved": 0,
+      "optimized": 0,
+      "offline_integrity_verified": 0,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 0
+    },
+    {
+      "category": "military_vehicles",
+      "assets": [],
+      "acquired": 0,
+      "preserved": 0,
+      "optimized": 0,
+      "offline_integrity_verified": 0,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 0
+    },
+    {
+      "category": "aircraft",
+      "assets": [],
+      "acquired": 0,
+      "preserved": 0,
+      "optimized": 0,
+      "offline_integrity_verified": 0,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 0
+    },
+    {
+      "category": "dedicated_vegetation",
+      "assets": [],
+      "acquired": 0,
+      "preserved": 0,
+      "optimized": 0,
+      "offline_integrity_verified": 0,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 0
+    },
+    {
+      "category": "glass",
+      "assets": [],
+      "acquired": 0,
+      "preserved": 0,
+      "optimized": 0,
+      "offline_integrity_verified": 0,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 0
+    },
+    {
+      "category": "flat_roof_membrane",
+      "assets": [],
+      "acquired": 0,
+      "preserved": 0,
+      "optimized": 0,
+      "offline_integrity_verified": 0,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 0
+    },
+    {
+      "category": "storefront_specific_fixtures",
+      "assets": [],
+      "acquired": 0,
+      "preserved": 0,
+      "optimized": 0,
+      "offline_integrity_verified": 0,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 0
+    },
+    {
+      "category": "rubble",
+      "assets": [],
+      "acquired": 0,
+      "preserved": 0,
+      "optimized": 0,
+      "offline_integrity_verified": 0,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 0
+    },
+    {
+      "category": "effects",
+      "assets": [],
+      "acquired": 0,
+      "preserved": 0,
+      "optimized": 0,
+      "offline_integrity_verified": 0,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 0
+    },
+    {
+      "category": "audio",
+      "assets": [],
+      "acquired": 0,
+      "preserved": 0,
+      "optimized": 0,
+      "offline_integrity_verified": 0,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 0
+    },
+    {
+      "category": "animations",
+      "assets": [],
+      "acquired": 0,
+      "preserved": 0,
+      "optimized": 0,
+      "offline_integrity_verified": 0,
+      "fully_validated": 0,
+      "integrated_confirmed": 0,
+      "released": 0
+    }
+  ],
+  "evidence": {
+    "materials": "https://github.com/erin6374/dragon-defense-assets/releases/tag/materials-v1-rebuild",
+    "models": "https://github.com/erin6374/dragon-defense-assets/releases/tag/urban-models-prepared-v1",
+    "experimental": "https://github.com/erin6374/dragon-defense-assets/releases/tag/urban-lod-experiments-v1",
+    "proxies": "https://github.com/erin6374/dragon-defense-assets/releases/tag/urban-model-proxies-v1",
+    "validation": {
+      "script_commit": "73d1b003fb9e1d0fe6c71e2b1dc928dea8964900",
+      "workflow_commit": "2bc9110b64aba1641ffca909ba4ee7bca00dac12",
+      "status": "published_verified_partial_geometry_screen",
+      "run_id": 47687378036,
+      "release_url": "https://github.com/erin6374/dragon-defense-assets/releases/tag/urban-lod-validation-v1",
+      "package_bytes": 116668,
+      "package_sha256": "439d3434fba284f9629703036a270f168315aaaf090a4fa5cf16a40e4caff251",
+      "dimension_pass": 4,
+      "silhouette_pass": 2,
+      "variants": [
+        {
+          "id": "mobile-fire_hydrant",
+          "min_iou": 0.633215589776155,
+          "bound_delta_m": 0.001755356788635254,
+          "pass": false
+        },
+        {
+          "id": "balanced-fire_hydrant",
+          "min_iou": 0.9465723405268924,
+          "bound_delta_m": 0.000255584716796875,
+          "pass": false
+        },
+        {
+          "id": "mobile-modular_urban_apartments_facade",
+          "min_iou": 0.9757485435577835,
+          "bound_delta_m": 0,
+          "pass": true
+        },
+        {
+          "id": "balanced-modular_urban_apartments_facade",
+          "min_iou": 0.9792270316052244,
+          "bound_delta_m": 0,
+          "pass": true
+        }
+      ]
+    },
+    "facade_separation": {
+      "script_commit": "0539ad2a4c343f637df349599676d21680b084b5",
+      "workflow_commit": "a0f90950017d966e477f43b290b133738b25a8ec",
+      "source_named_nodes": 147,
+      "target_variants": 441,
+      "status": "published_verified_mobile_balanced_only",
+      "recovery_commit": "50a5a8ffa81461913a441ee2ef57ac7f39e436e0",
+      "run_id": 47734909524,
+      "job_id": 146352573126,
+      "published_at_et": "2026-12-06T21:20:29-05:00",
+      "release_url": "https://github.com/erin6374/dragon-defense-assets/releases/tag/facade-components-v1",
+      "unique_source_count": 1,
+      "source_named_modules": 147,
+      "released_variants": 294,
+      "files": [
+        {
+          "name": "facade-components-mobile-v1.zip",
+          "bytes": 15923953,
+          "sha256": "920082b57aa0a37c1924332e6e86fb466bcc97f6fdb8d2bd744fdc87949c3e01"
+        },
+        {
+          "name": "facade-components-balanced-v1.zip",
+          "bytes": 30347127,
+          "sha256": "a6bb86aa33b3e82b20326815dcb574be8359d1a8d1486916d39d371eb6185329"
+        },
+        {
+          "name": "manifest.json",
+          "bytes": 257508,
+          "sha256": "ede32b84058f6b75f6af0410d668d18e98203b8abe9afb2d8d322247ee6f6d7e"
+        }
+      ],
+      "notes": "No regeneration; recovered exact draft. Cinematic modules remain unpublished. Offline checks only."
+    }
+  },
+  "next": [
+    "Publish atlas candidate for non-repeating UV surfaces",
+    "Textured preview and runtime loader tests for facade modules",
+    "Prioritize vehicle, vegetation and glass sources after next daily acquisition window",
+    "Correct hydrant silhouette degradation",
+    "Record accepted integration evidence"
+  ]
+}
